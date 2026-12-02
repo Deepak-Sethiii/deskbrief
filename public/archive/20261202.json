@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-02T11:02:39.412684+00:00",
+  "commentary_source": "fallback",
+  "commentary": {
+    "market_tone": "Breadth was risk-off: 1 of 8 names advanced on the day.",
+    "bullets": [
+      "Best performer on the day: ICICIBANK.NS at +0.24%.",
+      "Weakest on the day: TCS.NS at -3.92%.",
+      "Median one-day move across the watchlist: -1.50%.",
+      "INFY.NS sits furthest below its 52-week high, at -28.5%.",
+      "1 name(s) within 5% of the 52-week high: ICICIBANK.NS."
+    ],
+    "watch_items": [
+      "Highest 30-day realised volatility: RELIANCE.NS at 36.5% annualised.",
+      "60 headlines collected, 1 tagged to a watchlist name by substring match (unverified).",
+      "Commentary model was unavailable, so no qualitative read is included."
+    ],
+    "source": "deterministic-fallback (model returned unusable output twice)",
+    "source_kind": "fallback"
+  },
+  "comps": [
+    {
+      "ticker": "BHARTIARTL.NS",
+      "sector": "Communication Services",
+      "currency": "INR",
+      "last_close": 2050.0,
+      "ret_1d": -0.0225993633,
+      "ret_5d": -0.0318772137,
+      "ret_21d": 0.0386583831,
+      "realised_vol_30d": 0.2654130984,
+      "high_52w": 2161.6999511719,
+      "pct_from_52w_high": -0.0516722735,
+      "market_cap_bn": 12790.8689781,
+      "pe": 40.362274,
+      "ev_ebitda": 12.494
+    },
+    {
+      "ticker": "HDFCBANK.NS",
+      "sector": "Financial Services",
+      "currency": "INR",
+      "last_close": 858.1500244141,
+      "ret_1d": -0.011404831,
+      "ret_5d": 0.0141219712,
+      "ret_21d": 0.2386692257,
+      "realised_vol_30d": 0.287670953,
+      "high_52w": 986.9759521484,
+      "pct_from_52w_high": -0.1305259033,
+      "market_cap_bn": 13245.4600589758,
+      "pe": 18.89366,
+      "ev_ebitda": null
+    },
+    {
+      "ticker": "ICICIBANK.NS",
+      "sector": "Financial Services",
+      "currency": "INR",
+      "last_close": 1650.0,
+      "ret_1d": 0.0024301337,
+      "ret_5d": 0.006097561,
+      "ret_21d": 0.1802575107,
+      "realised_vol_30d": 0.3299399847,
+      "high_52w": 1685.0999755859,
+      "pct_from_52w_high": -0.0208296102,
+      "market_cap_bn": 11856.1264734,
+      "pe": 20.262802,
+      "ev_ebitda": null
+    },
+    {
+      "ticker": "INFY.NS",
+      "sector": "Technology",
+      "currency": "INR",
+      "last_close": 1156.0,
+      "ret_1d": -0.0175915289,
+      "ret_5d": 0.0230088496,
+      "ret_21d": -0.0021256833,
+      "realised_vol_30d": 0.3355199418,
+      "high_52w": 1616.9676513672,
+      "pct_from_52w_high": -0.2850815543,
+      "market_cap_bn": 4682.235304516,
+      "pe": 15.39281,
+      "ev_ebitda": 972.444
+    },
+    {
+      "ticker": "ITC.NS",
+      "sector": "Consumer Defensive",
+      "currency": "INR",
+      "last_close": 303.5,
+      "ret_1d": -0.0154095702,
+      "ret_5d": -0.0185933711,
+      "ret_21d": 0.1426957569,
+      "realised_vol_30d": 0.2206834082,
+      "high_52w": 388.4066772461,
+      "pct_from_52w_high": -0.2186025169,
+      "market_cap_bn": 3803.6738068835,
+      "pe": 20.13935,
+      "ev_ebitda": 14.964
+    },
+    {
+      "ticker": "LT.NS",
+      "sector": "Industrials",
+      "currency": "INR",
+      "last_close": 4110.0,
+      "ret_1d": -0.0054205553,
+      "ret_5d": -0.0110683349,
+      "ret_21d": 0.0615492037,
+      "realised_vol_30d": 0.2058066273,
+      "high_52w": 4375.3642578125,
+      "pct_from_52w_high": -0.0606496379,
+      "market_cap_bn": 5654.89632624,
+      "pe": 32.17725,
+      "ev_ebitda": 17.696
+    },
+    {
+      "ticker": "RELIANCE.NS",
+      "sector": "Energy",
+      "currency": "INR",
+      "last_close": 1349.0999755859,
+      "ret_1d": -0.014608137,
+      "ret_5d": -0.0180508395,
+      "ret_21d": 0.1581251157,
+      "realised_vol_30d": 0.364695811,
+      "high_52w": 1584.9718017578,
+      "pct_from_52w_high": -0.1488176799,
+      "market_cap_bn": 18256.6585014959,
+      "pe": 22.233025,
+      "ev_ebitda": 12.214
+    },
+    {
+      "ticker": "TCS.NS",
+      "sector": "Technology",
+      "currency": "INR",
+      "last_close": 2522.3000488281,
+      "ret_1d": -0.0391604301,
+      "ret_5d": 0.0019862551,
+      "ret_21d": 0.0078717935,
+      "realised_vol_30d": 0.2983090164,
+      "high_52w": 3187.337890625,
+      "pct_from_52w_high": -0.2086499344,
+      "market_cap_bn": 9125.9023233158,
+      "pe": 17.512323,
+      "ev_ebitda": 12.515
+    }
+  ],
+  "headlines": [
+    {
+      "url_hash": "7ec0c6d3dddf618a",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Rupee hits near two-week low on index rebalancing outflows, oil firms return",
+      "published_at": "2026-12-02T10:49:35.000",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-hits-near-two-week-low-on-index-rebalancing-outflows-oil-firms-return/articleshow/136370559.cms",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "dcc079d1dddae55e",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Warren Buffett\u2019s top 10 quotes about life, investing and everything under the sun",
+      "published_at": "2026-12-02T09:45:50.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/warren-buffetts-top-10-quotes-about-life-investing-and-everything-under-the-sun/slideshow/136369335.cms",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "80ecf0e0a5a1edb8",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Divi's Labs gains 2%, hits record high; Laurus Labs, Sai Life also shine",
+      "published_at": "2026-12-02T09:19:50.000",
+      "url": "https://www.business-standard.com/markets/news/divi-s-labs-gains-2-hits-record-high-laurus-labs-sai-life-also-shine-126120200579_1.html",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "f4aee51b7e6b42f9",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Multibagger stock: Why are Aether Industries shares up 5% in trade?",
+      "published_at": "2026-12-02T08:59:51.000",
+      "url": "https://www.business-standard.com/markets/news/multibagger-stock-why-are-aether-industries-shares-up-5-in-trade-126120200556_1.html",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "89ce5bff86e3aa8c",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "RBI Deputy Governor calls for broader bond market liquidity",
+      "published_at": "2026-12-02T08:57:33.000",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/rbi-deputy-governor-calls-for-broader-bond-market-liquidity/articleshow/136366727.cms",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "32c1a9726b5ee13e",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Crude-sensitive stocks fall as oil tops $96; BPCL, HPCL top laggards",
+      "published_at": "2026-12-02T08:35:42.000",
+      "url": "https://www.business-standard.com/markets/news/crude-sensitive-stocks-fall-as-oil-tops-96-bpcl-hpcl-top-laggards-126120200525_1.html",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "6257722527aa8c4f",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "DEE Development up 5% amid selloff as Equirus initiates coverage with LONG",
+      "published_at": "2026-12-02T08:24:03.000",
+      "url": "https://www.business-standard.com/markets/news/dee-development-up-5-amid-selloff-as-equirus-initiates-coverage-with-long-126120200499_1.html",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "360bee927382cabb",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Brokerages turn positive on APL Apollo after Tata Steel recasts deal",
+      "published_at": "2026-12-02T08:07:59.000",
+      "url": "https://www.business-standard.com/markets/news/tata-steel-apl-apollo-reworked-deal-brokerages-minority-shareholders-126120200492_1.html",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "48ba333137d57ed7",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Trent jumps 4% in weak market, hits new high; stock up 32% in two months",
+      "published_at": "2026-12-02T08:03:09.000",
+      "url": "https://www.business-standard.com/markets/news/trent-jumps-4-in-weak-market-hits-new-high-stock-up-32-in-two-months-126120200468_1.html",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "5a0086e11fac8ae8",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Brent rebounds as Hormuz risks revive, $100 back in focus: Kotak Neo",
+      "published_at": "2026-12-02T07:32:59.000",
+      "url": "https://www.business-standard.com/markets/news/brent-rebounds-as-hormuz-risks-revive-100-back-in-focus-kotak-neo-126120200437_1.html",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "509892f7c7a6dc8e",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Vodafone Idea: Nomura upgrades stock to 'buy' on these 3 key triggers",
+      "published_at": "2026-12-02T06:43:00.000",
+      "url": "https://www.business-standard.com/markets/news/vodafone-idea-nomura-upgrades-stock-to-buy-on-these-3-key-triggers-126120200368_1.html",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "06971fc5c26c6634",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Urban Company up 51% from Oct low, nears new high; what's behind the rally?",
+      "published_at": "2026-12-02T06:41:51.000",
+      "url": "https://www.business-standard.com/markets/news/urban-company-up-51-from-oct-low-nears-new-high-what-s-behind-the-rally-126120200366_1.html",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "7f3f91497648228b",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Wall Street mourns the demise of Warren Buffett: Bill Gates, Tim Cook & others pay tribute",
+      "published_at": "2026-12-02T06:36:14.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-mourns-the-demise-of-warren-buffett-bill-gates-tim-cook-amp-others-pay-tribute/slideshow/136363211.cms",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "9b4387c19615f3a2",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Rupee retreats to near 93/USD on outflows, partial return of oil refiners' dollar demand",
+      "published_at": "2026-12-02T06:32:18.000",
+      "url": "https://economictimes.indiatimes.com/markets/forex/rupee-retreats-to-near-93/usd-on-outflows-partial-return-of-oil-refiners-dollar-demand/articleshow/136362277.cms",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "b3eb1e41d60af2ae",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Paytm slides 5% as Vijay Shekhar Sharma-linked entity likely sells stake",
+      "published_at": "2026-12-02T06:24:21.000",
+      "url": "https://www.business-standard.com/markets/news/paytm-shares-slide-5-as-promoter-linked-entity-likely-sells-1-98-stake-126120200351_1.html",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "78b7762e415d1f65",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Steamhouse India shares jump 9% on \u20b9409-crore GIDC order win",
+      "published_at": "2026-12-02T06:06:07.000",
+      "url": "https://www.business-standard.com/markets/news/steamhouse-india-shares-jump-9-on-409-crore-gidc-order-win-126120200324_1.html",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "a7714ef17b294d06",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Gold price rises on MCX despite global weakness; silver trades lower",
+      "published_at": "2026-12-02T06:00:35.000",
+      "url": "https://www.business-standard.com/markets/commodities/gold-price-rises-on-mcx-despite-global-weakness-silver-trades-lower-126120200321_1.html",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "bccd5dedc74dca46",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "MTAR Technologies share price surges 33% in one week; here's why",
+      "published_at": "2026-12-02T05:46:13.000",
+      "url": "https://www.business-standard.com/markets/news/mtar-technologies-share-price-surges-33-in-1-week-here-s-why-126120200281_1.html",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "4ce3cf02d5597a13",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Aditya Birla Sun Life AMC and Apollo Tyres among 15 smallcap stocks down over 20% from their 52-week high",
+      "published_at": "2026-12-02T05:35:55.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/aditya-birla-sun-life-amc-and-apollo-tyres-among-15-smallcap-stocks-down-over-20-from-their-52-week-high/slideshow/136360937.cms",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "fb8f23d65f0c6125",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Emcure Pharma shares tank 5% as promoters plan stake sales via open market",
+      "published_at": "2026-12-02T05:34:47.000",
+      "url": "https://www.business-standard.com/markets/news/emcure-pharma-shares-tank-5-as-promoters-plan-stake-sales-via-open-market-126120200288_1.html",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "83a1287847acbe3a",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Nasdaq Listing: Can Zip unlock value through US business demerger?",
+      "published_at": "2026-12-02T05:29:04.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-listing-can-zip-unlock-value-through-us-business-demerger/slideshow/136360550.cms",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "350898c9c68789ad",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Dec stock picks: Axis Securities overweight on banking, consumption themes",
+      "published_at": "2026-12-02T05:16:29.000",
+      "url": "https://www.business-standard.com/markets/news/dec-stock-picks-axis-securities-overweight-on-banking-consumption-themes-126120200266_1.html",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "8e301c021b0daf42",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Even as trading and markets moved faster, Warren Buffett made patience profitable and cool",
+      "published_at": "2026-12-02T05:08:35.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/even-as-trading-and-markets-moved-faster-warren-buffett-made-patience-profitable-and-cool/articleshow/136359698.cms",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "bf7805db683547a6",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Reits not directly tied to geopolitics: PPFAS' Thakkar",
+      "published_at": "2026-12-02T05:01:22.000",
+      "url": "https://www.business-standard.com/markets/news/reits-not-directly-tied-to-geopolitics-ppfas-thakkar-126120200246_1.html",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    },
+    {
+      "url_hash": "45f851bb8d8606d4",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Leela Palaces hits new high in weak market; surges 30% in two months",
+      "published_at": "2026-12-02T05:01:04.000",
+      "url": "https://www.business-standard.com/markets/news/leela-palaces-hits-new-high-in-weak-market-surges-30-in-two-months-126120200232_1.html",
+      "fetched_at": "2026-12-02T11:02:37.633"
+    }
+  ]
+}
