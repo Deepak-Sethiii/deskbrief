@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T02:25:11.870452+00:00",
+  "generated_at": "2026-12-08T23:40:45.796627+00:00",
   "commentary_source": "fallback",
   "commentary": {
     "market_tone": "Breadth was risk-on: 6 of 8 names advanced on the day.",
@@ -13,7 +13,7 @@
     ],
     "watch_items": [
       "Highest 30-day realised volatility: RELIANCE.NS at 35.9% annualised.",
-      "50 headlines collected, 6 tagged to a watchlist name by substring match (unverified).",
+      "60 headlines collected, 4 tagged to a watchlist name by substring match (unverified).",
       "Commentary model was unavailable, so no qualitative read is included."
     ],
     "source": "deterministic-fallback (model returned unusable output twice)",
@@ -31,9 +31,9 @@
       "realised_vol_30d": 0.2596180681,
       "high_52w": 2161.6999511719,
       "pct_from_52w_high": -0.0493592791,
-      "market_cap_bn": 12822.06621951,
-      "pe": 40.46072,
-      "ev_ebitda": 12.274
+      "market_cap_bn": 12689.7899159316,
+      "pe": 40.043316,
+      "ev_ebitda": 12.164
     },
     {
       "ticker": "HDFCBANK.NS",
@@ -46,8 +46,8 @@
       "realised_vol_30d": 0.2615860925,
       "high_52w": 986.7791748047,
       "pct_from_52w_high": -0.1193571752,
-      "market_cap_bn": 13412.928350272,
-      "pe": 18.994535,
+      "market_cap_bn": 13442.2546608192,
+      "pe": 19.036066,
       "ev_ebitda": null
     },
     {
@@ -61,8 +61,8 @@
       "realised_vol_30d": 0.3295300933,
       "high_52w": 1685.0999755859,
       "pct_from_52w_high": -0.0195240786,
-      "market_cap_bn": 11872.942187668,
-      "pe": 20.28982,
+      "market_cap_bn": 11975.7043581285,
+      "pe": 20.901793,
       "ev_ebitda": null
     },
     {
@@ -76,9 +76,9 @@
       "realised_vol_30d": 0.3349782127,
       "high_52w": 1616.9676513672,
       "pct_from_52w_high": -0.2443262403,
-      "market_cap_bn": 4949.5015956596,
-      "pe": 16.270308,
-      "ev_ebitda": 1009.821
+      "market_cap_bn": 4977.8561170115,
+      "pe": 16.363516,
+      "ev_ebitda": 1015.61
     },
     {
       "ticker": "ITC.NS",
@@ -91,9 +91,9 @@
       "realised_vol_30d": 0.2189575368,
       "high_52w": 388.4066772461,
       "pct_from_52w_high": -0.2160278959,
-      "market_cap_bn": 3816.2065047645,
-      "pe": 20.205708,
-      "ev_ebitda": 14.771
+      "market_cap_bn": 3782.3682204858,
+      "pe": 20.026543,
+      "ev_ebitda": 14.633
     },
     {
       "ticker": "LT.NS",
@@ -106,9 +106,9 @@
       "realised_vol_30d": 0.2044853701,
       "high_52w": 4375.3642578125,
       "pct_from_52w_high": -0.0515075419,
-      "market_cap_bn": 5709.9318136,
-      "pe": 31.967337,
-      "ev_ebitda": 17.763
+      "market_cap_bn": 5723.69068544,
+      "pe": 32.04437,
+      "ev_ebitda": 17.802
     },
     {
       "ticker": "RELIANCE.NS",
@@ -121,9 +121,9 @@
       "realised_vol_30d": 0.3586695442,
       "high_52w": 1584.9718017578,
       "pct_from_52w_high": -0.1551900176,
-      "market_cap_bn": 18119.980858265,
-      "pe": 22.066578,
-      "ev_ebitda": 11.996
+      "market_cap_bn": 17958.9444339085,
+      "pe": 21.870468,
+      "ev_ebitda": 11.91
     },
     {
       "ticker": "TCS.NS",
@@ -134,14 +134,212 @@
       "ret_5d": 0.0247673824,
       "ret_21d": 0.0938424046,
       "realised_vol_30d": 0.3201292414,
-      "high_52w": 3187.3376464844,
-      "pct_from_52w_high": -0.1640044472,
-      "market_cap_bn": 9640.7563537917,
-      "pe": 18.677977,
-      "ev_ebitda": 12.711
+      "high_52w": 3187.337890625,
+      "pct_from_52w_high": -0.1640045113,
+      "market_cap_bn": 9649.8012192578,
+      "pe": 18.6955,
+      "ev_ebitda": 12.723
     }
   ],
   "headlines": [
+    {
+      "url_hash": "66f3083dac7e0ba0",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Venture Catalysts launches Rs 300-cr listed equities investment fund",
+      "published_at": "2026-12-08T15:59:25.000",
+      "url": "https://economictimes.indiatimes.com/markets/aif-pms/venture-catalysts-launches-rs-300-cr-listed-equities-investment-fund/articleshow/136567141.cms",
+      "fetched_at": "2026-12-08T23:40:33.239"
+    },
+    {
+      "url_hash": "e256195dd554524b",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Market Trading Guide: Voltas, Gabriel India among 5 stocks to buy on Wednesday for good returns",
+      "published_at": "2026-12-08T15:20:14.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-voltas-gabriel-india-among-5-stocks-to-buy-on-wednesday-for-good-returns/slideshow/136566622.cms",
+      "fetched_at": "2026-12-08T23:40:33.239"
+    },
+    {
+      "url_hash": "48ff31b7f761a11a",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Tesla-SpaceX mega-merger falls through after months of talks. What went wrong?",
+      "published_at": "2026-12-08T12:59:30.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/tesla-spacex-mega-merger-falls-through-after-months-of-talks-what-went-wrong/slideshow/136562390.cms",
+      "fetched_at": "2026-12-08T23:40:33.239"
+    },
+    {
+      "url_hash": "ae954a06caf62705",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Piccadily Agro Industries among 8 stocks that hit 52-week lows and fell up to 20% in a month",
+      "published_at": "2026-12-08T12:38:41.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/piccadily-agro-industries-among-8-stocks-that-hit-52-week-lows-and-fell-up-to-20-in-a-month/slideshow/136562157.cms",
+      "fetched_at": "2026-12-08T23:40:33.239"
+    },
+    {
+      "url_hash": "80a2c7c48e82fa08",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Fibe IPO: Chiratae Ventures, Piramal Finance among investors eyeing big returns",
+      "published_at": "2026-12-08T12:14:10.000",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/fibe-ipo-chiratae-ventures-piramal-finance-among-investors-eyeing-big-returns/slideshow/136561022.cms",
+      "fetched_at": "2026-12-08T23:40:33.239"
+    },
+    {
+      "url_hash": "43e2e3fd03fac49b",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report",
+      "published_at": "2026-12-08T10:46:35.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-likely-offloads-adani-power-shares-worth-1-35-billion-report/articleshow/136557400.cms",
+      "fetched_at": "2026-12-08T23:40:33.239"
+    },
+    {
+      "url_hash": "e4fb0cd43488bd41",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Fed set for another 25-bps rate hike? Inflation worries, Trump pressure and what lies ahead",
+      "published_at": "2026-12-08T10:41:07.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/fed-set-for-another-25-bps-rate-hike-inflation-worries-trump-pressure-and-what-lies-ahead/slideshow/136557894.cms",
+      "fetched_at": "2026-12-08T23:40:33.239"
+    },
+    {
+      "url_hash": "96dae63df603d385",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Rupee closes at one-week high on foreign inflows, exporter hedging",
+      "published_at": "2026-12-08T10:39:46.000",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-closes-at-one-week-high-on-foreign-inflows-exporter-hedging/articleshow/136557366.cms",
+      "fetched_at": "2026-12-08T23:40:33.239"
+    },
+    {
+      "url_hash": "1a401e0faa6e7d75",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "The Oracle of Omaha Lives On Through His Lessons: What Warren Buffett Taught Us About Investing",
+      "published_at": "2026-12-08T08:46:26.000",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/the-oracle-of-omaha-lives-on-through-his-lessons-what-warren-buffett-taught-us-about-investing/articleshow/136553604.cms",
+      "fetched_at": "2026-12-08T23:40:33.239"
+    },
+    {
+      "url_hash": "6480326255b9dc5a",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Stocks to buy in 2027: Nomura bullish on these 10 sectors, lists top picks",
+      "published_at": "2026-12-08T08:24:56.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-nomura-bullish-on-these-10-sectors-lists-top-picks/slideshow/136554362.cms",
+      "fetched_at": "2026-12-08T23:40:33.239"
+    },
+    {
+      "url_hash": "27ab610e0387235a",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Cupid, Kaynes Technology among 19 smallcap stocks to report rising profits for 4 straight quarters",
+      "published_at": "2026-12-08T07:09:36.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/cupid-kaynes-technology-among-19-smallcap-stocks-to-report-rising-profits-for-4-straight-quarters/slideshow/136551921.cms",
+      "fetched_at": "2026-12-08T23:40:33.239"
+    },
+    {
+      "url_hash": "3224969d132c5d22",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Indian bonds rally alongside Treasuries as oil slips",
+      "published_at": "2026-12-08T06:08:43.000",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-rally-alongside-treasuries-as-oil-slips/articleshow/136550128.cms",
+      "fetched_at": "2026-12-08T23:40:33.239"
+    },
+    {
+      "url_hash": "131d87be1544b16f",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Can Nvidia overcome mounting challenges to its AI growth story?",
+      "published_at": "2026-12-08T06:01:14.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-nvidia-overcome-mounting-challenges-to-its-ai-growth-story/slideshow/136551433.cms",
+      "fetched_at": "2026-12-08T23:40:33.239"
+    },
+    {
+      "url_hash": "a2d9644c17767678",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "\u200bNomura, Goldman Sachs, JPMorgan set Nifty targets for 2027. How much upside do they see?",
+      "published_at": "2026-12-08T05:24:17.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/nomura-goldman-sachs-jpmorgan-set-nifty-targets-for-2027-how-much-upside-do-they-see/slideshow/136549030.cms",
+      "fetched_at": "2026-12-08T23:40:33.239"
+    },
+    {
+      "url_hash": "febe88e32f4f86c4",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Tesla-SpaceX merger talks collapse: $168 billion wiped out in record stock rout; what's next for Elon Musk?",
+      "published_at": "2026-12-08T05:11:45.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/tesla-spacex-merger-talks-collapse-168-billion-wiped-out-in-record-stock-rout-whats-next-for-elon-musk/slideshow/136548842.cms",
+      "fetched_at": "2026-12-08T23:40:33.239"
+    },
+    {
+      "url_hash": "8a6d64c15899f15c",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Swiggy, ixigo and 8 other stocks saw sharpest decline in FII holdings in Q2. Check full list",
+      "published_at": "2026-12-08T04:44:21.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-ixigo-and-8-other-stocks-saw-sharpest-decline-in-fii-holdings-in-q2-check-full-list/slideshow/136548303.cms",
+      "fetched_at": "2026-12-08T23:40:33.239"
+    },
+    {
+      "url_hash": "92c71fccb1c171df",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Coforge among 9 stocks showing White Marubozu pattern",
+      "published_at": "2026-12-08T04:22:58.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/coforge-among-9-stocks-showing-white-marubozu-pattern/slideshow/136547837.cms",
+      "fetched_at": "2026-12-08T23:40:33.239"
+    },
+    {
+      "url_hash": "83e3dbc4cb064b14",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Dixon Technologies among 6 stocks showing RSI trending up",
+      "published_at": "2026-12-08T04:09:13.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/dixon-technologies-among-6-stocks-showing-rsi-trending-up/slideshow/136547553.cms",
+      "fetched_at": "2026-12-08T23:40:33.239"
+    },
+    {
+      "url_hash": "77803632a139a06f",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Karur Vysya Bank among 3 stocks that closed above VWAP",
+      "published_at": "2026-12-08T04:05:11.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/karur-vysya-bank-among-3-stocks-that-closed-above-vwap/slideshow/136547468.cms",
+      "fetched_at": "2026-12-08T23:40:33.239"
+    },
+    {
+      "url_hash": "efadad83aa00d760",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "US stocks end higher as big technology companies shake off a two-day sell-off: Stock Market Live Updates",
+      "published_at": "2026-12-08T03:21:15.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-tesla-nvidia-ai-stocks-earnings-treasury-yield-news-8th-december-2026/liveblog/136546832.cms",
+      "fetched_at": "2026-12-08T23:40:33.239"
+    },
+    {
+      "url_hash": "b4eb783fc885db9f",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Positive Breakout: These 5 stocks close above their 200 DMA",
+      "published_at": "2026-12-08T03:10:34.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-5-stocks-close-above-their-200-dma/slideshow/136546643.cms",
+      "fetched_at": "2026-12-08T23:40:33.239"
+    },
+    {
+      "url_hash": "9aa3dc3b9b52866c",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Amid fears of new-age tech, Bitcoin recovers from 3-year low",
+      "published_at": "2026-12-08T02:48:37.000",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/amid-fears-of-new-age-tech-bitcoin-recovers-from-3-year-low/articleshow/136546192.cms",
+      "fetched_at": "2026-12-08T23:40:33.239"
+    },
     {
       "url_hash": "982fd582252d9880",
       "ticker": null,
@@ -149,7 +347,7 @@
       "title": "Adani Enterprises' Rs 1,000 crore NCD issue opens tomorrow, offers up to 9.25% yield",
       "published_at": "2026-12-08T02:10:46.000",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-enterprises-rs-1000-crore-ncd-issue-opens-tomorrow-offers-up-to-9-25-yield/articleshow/136545704.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
+      "fetched_at": "2026-12-08T23:40:33.239"
     },
     {
       "url_hash": "0a1bba0e8ab75239",
@@ -158,7 +356,7 @@
       "title": "Wall Street extends the trading day, faces test of overnight liquidity",
       "published_at": "2026-12-08T02:09:48.000",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-extends-the-trading-day-faces-test-of-overnight-liquidity/articleshow/136545707.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
+      "fetched_at": "2026-12-08T23:40:33.239"
     },
     {
       "url_hash": "9cfdf3aef9f9675b",
@@ -167,205 +365,7 @@
       "title": "Aussie dollar slips ahead of RBA decision, Fed meeting looms",
       "published_at": "2026-12-08T02:08:53.000",
       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/aussie-dollar-slips-ahead-of-rba-decision-fed-meeting-looms/articleshow/136545694.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
-    },
-    {
-      "url_hash": "987e2510f2114304",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "Gold holds steady as investors await Fed decision",
-      "published_at": "2026-12-08T02:04:30.000",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-investors-await-fed-decision/articleshow/136545638.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
-    },
-    {
-      "url_hash": "f2fafb19c25eed81",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade lower",
-      "published_at": "2026-12-08T01:35:52.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-lg-electronics-tips-share-price-08-december-2026/liveblog/136545521.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
-    },
-    {
-      "url_hash": "b05ed5f4fd797296",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "Global Market Today: Asian stocks drop on AI trade woes, oil declines",
-      "published_at": "2026-12-08T00:55:15.000",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-drop-on-ai-trade-woes-oil-declines/articleshow/136545039.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
-    },
-    {
-      "url_hash": "81fcd2dc794406ae",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "Cyberattacks disrupt global business; factory, logistics cos hit, IPO cancelled",
-      "published_at": "2026-12-07T18:31:57.000",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/cyberattacks-disrupt-global-business-factory-logistics-cos-hit-ipo-cancelled/articleshow/136545541.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
-    },
-    {
-      "url_hash": "1fb9308030815a48",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
-      "published_at": "2026-12-07T14:41:43.000",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/stockgro-parent-assetgro-fintech-gets-sebi-nod-to-float-ipo/articleshow/136533081.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
-    },
-    {
-      "url_hash": "83aa9be5a11fabe1",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "US stocks today: US stocks slide as AI trade faces fresh scrutiny, Tesla plunges 11% after SpaceX deal collapse",
-      "published_at": "2026-12-07T14:38:55.000",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-nasdaq-falls-1-at-open-as-ai-jitters-linger-tesla-drops/articleshow/136533168.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
-    },
-    {
-      "url_hash": "b80a5b16ffde8058",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "Oyo's Rs 3,350 crore IPO set to hit D-Street this week. Check all key details",
-      "published_at": "2026-12-07T12:47:06.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/oyos-rs-3350-crore-ipo-set-to-hit-d-street-this-week-check-all-key-details/slideshow/136530276.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
-    },
-    {
-      "url_hash": "19510c88aa8b9398",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "Propstack inks pact with Knight Frank India to provide data on office, warehousing assets",
-      "published_at": "2026-12-07T12:45:49.000",
-      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/propstack-inks-pact-with-knight-frank-india-to-provide-data-on-office-warehousing-assets/articleshow/136529900.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
-    },
-    {
-      "url_hash": "e3844c30fb2cec0b",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "India bonds track Treasuries higher, RBI cash infusion bets rise",
-      "published_at": "2026-12-07T12:43:24.000",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-track-treasuries-higher-rbi-cash-infusion-bets-rise/articleshow/136529800.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
-    },
-    {
-      "url_hash": "5e898c7d73e095fd",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "Tata Sons said to seek stake sale by group firms in IPO plan",
-      "published_at": "2026-12-07T12:07:28.000",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/articleshow/136528351.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
-    },
-    {
-      "url_hash": "15fadcf7d072367a",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "Divis Laboratories among 6 stocks hitting 52-week highs; stock rallies up to 25% in a month",
-      "published_at": "2026-12-07T12:00:48.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/divis-laboratories-among-6-stocks-hitting-52-week-highs-stock-rallies-up-to-25-in-a-month/slideshow/136528522.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
-    },
-    {
-      "url_hash": "e4ad54fb33e67299",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "Rupee rises 31 paise to 92.72 against US dollar amid stocks rally",
-      "published_at": "2026-12-07T10:55:05.000",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-31-paise-to-92-72-against-us-dollar-amid-stocks-rally/articleshow/136526125.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
-    },
-    {
-      "url_hash": "5590528a60487e87",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "ONGC, Coal India among top 10 dividend-yield stocks. Do you own any?",
-      "published_at": "2026-12-07T08:30:26.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ongc-coal-india-among-top-10-dividend-yield-stocks-do-you-own-any/slideshow/136521276.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
-    },
-    {
-      "url_hash": "c179f2c9a721e96b",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "India bonds steady as traders await Fed decision",
-      "published_at": "2026-12-07T07:28:49.000",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-as-traders-await-fed-decision/articleshow/136518768.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
-    },
-    {
-      "url_hash": "d34edfd3c6d45735",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "23-hour US stock trading begins: Opportunities and risks for global investors",
-      "published_at": "2026-12-07T07:03:24.000",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/23-hour-us-stock-trading-begins-opportunities-and-risks-for-global-investors/slideshow/136519114.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
-    },
-    {
-      "url_hash": "120b37b2f138ad69",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "India bonds seen rising as Treasury yields dip on weak US data",
-      "published_at": "2026-12-07T06:59:15.000",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-seen-rising-as-treasury-yields-dip-on-weak-us-data/articleshow/136518040.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
-    },
-    {
-      "url_hash": "b3db45d664a76962",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "Tech picks: Tata Motors, Cohance among 5 stocks to buy for up to 20% returns in short term",
-      "published_at": "2026-12-07T06:23:47.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/slideshow/136517642.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
-    },
-    {
-      "url_hash": "10b105a1ea5218e3",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "Global Markets: 5 key triggers investors will track this week",
-      "published_at": "2026-12-07T05:57:14.000",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/global-markets-5-key-triggers-investors-will-track-this-week/slideshow/136516838.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
-    },
-    {
-      "url_hash": "5d2fb124cfc2e6f2",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "Rupee inches higher as Fed rate hike bets cool, traders cite muted flows",
-      "published_at": "2026-12-07T05:54:36.000",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-inches-higher-as-fed-rate-hike-bets-cool-traders-cite-muted-flows/articleshow/136516451.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
-    },
-    {
-      "url_hash": "3a3662804e200c23",
-      "ticker": "LT.NS",
-      "source": "Economic Times Markets",
-      "title": "Ashok Leyland among 3 midcap stocks with a rising dividend payout ratio for 5 consecutive years",
-      "published_at": "2026-12-07T05:50:39.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ashok-leyland-among-3-midcap-stocks-with-a-rising-dividend-payout-ratio-for-5-consecutive-years/slideshow/136516883.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
-    },
-    {
-      "url_hash": "8be6cbcb956b37b1",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "Tata Motors among 5 stocks showing White Marubozu pattern",
-      "published_at": "2026-12-07T04:05:16.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-among-5-stocks-showing-white-marubozu-pattern/slideshow/136514400.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
-    },
-    {
-      "url_hash": "d4bec64b7ea38de7",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "Ola Electric Mobility among 3 stocks that closed above VWAP",
-      "published_at": "2026-12-07T03:55:41.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ola-electric-mobility-among-3-stocks-that-closed-above-vwap/slideshow/136514343.cms",
-      "fetched_at": "2026-12-08T02:24:59.329"
+      "fetched_at": "2026-12-08T23:40:33.239"
     }
   ]
 }
