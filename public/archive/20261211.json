@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-11T06:01:05.047930+00:00",
+  "commentary_source": "fallback",
+  "commentary": {
+    "market_tone": "Breadth was risk-off: 1 of 8 names advanced on the day.",
+    "bullets": [
+      "Best performer on the day: RELIANCE.NS at +0.15%.",
+      "Weakest on the day: INFY.NS at -1.55%.",
+      "Median one-day move across the watchlist: -0.54%.",
+      "INFY.NS sits furthest below its 52-week high, at -25.2%.",
+      "1 name(s) within 5% of the 52-week high: ICICIBANK.NS."
+    ],
+    "watch_items": [
+      "Highest 30-day realised volatility: RELIANCE.NS at 36.2% annualised.",
+      "60 headlines collected, 5 tagged to a watchlist name by substring match (unverified).",
+      "Commentary model was unavailable, so no qualitative read is included."
+    ],
+    "source": "deterministic-fallback (model returned unusable output twice)",
+    "source_kind": "fallback"
+  },
+  "comps": [
+    {
+      "ticker": "BHARTIARTL.NS",
+      "sector": "Communication Services",
+      "currency": "INR",
+      "last_close": 1997.8000488281,
+      "ret_1d": -0.0010999756,
+      "ret_5d": -0.0249877751,
+      "ret_21d": -0.0527263875,
+      "realised_vol_30d": 0.2446037954,
+      "high_52w": 2161.6999511719,
+      "pct_from_52w_high": -0.0758199131,
+      "market_cap_bn": 12465.1700824402,
+      "pe": 39.743385,
+      "ev_ebitda": 11.988
+    },
+    {
+      "ticker": "HDFCBANK.NS",
+      "sector": "Financial Services",
+      "currency": "INR",
+      "last_close": 853.5,
+      "ret_1d": -0.0005854801,
+      "ret_5d": -0.0099756128,
+      "ret_21d": 0.0581453333,
+      "realised_vol_30d": 0.2629530189,
+      "high_52w": 985.3035888672,
+      "pct_from_52w_high": -0.1337695207,
+      "market_cap_bn": 13173.687395808,
+      "pe": 19.025858,
+      "ev_ebitda": null
+    },
+    {
+      "ticker": "ICICIBANK.NS",
+      "sector": "Financial Services",
+      "currency": "INR",
+      "last_close": 1648.9000244141,
+      "ret_1d": -0.0066867323,
+      "ret_5d": -0.0084786384,
+      "ret_21d": 0.0491855752,
+      "realised_vol_30d": 0.3262385003,
+      "high_52w": 1685.0999755859,
+      "pct_from_52w_high": -0.0214823759,
+      "market_cap_bn": 11850.2562749311,
+      "pe": 20.264225,
+      "ev_ebitda": null
+    },
+    {
+      "ticker": "INFY.NS",
+      "sector": "Technology",
+      "currency": "INR",
+      "last_close": 1209.0,
+      "ret_1d": -0.0154723127,
+      "ret_5d": 0.0321864165,
+      "ret_21d": 0.0467532468,
+      "realised_vol_30d": 0.3300095502,
+      "high_52w": 1616.9676513672,
+      "pct_from_52w_high": -0.2523041516,
+      "market_cap_bn": 4897.247982315,
+      "pe": 16.098536,
+      "ev_ebitda": 1014.866
+    },
+    {
+      "ticker": "ITC.NS",
+      "sector": "Consumer Defensive",
+      "currency": "INR",
+      "last_close": 299.549987793,
+      "ret_1d": -0.0051478521,
+      "ret_5d": -0.0086050179,
+      "ret_21d": 0.0510525887,
+      "realised_vol_30d": 0.2228171192,
+      "high_52w": 388.4066772461,
+      "pct_from_52w_high": -0.2287723015,
+      "market_cap_bn": 3754.1694972665,
+      "pe": 20.050201,
+      "ev_ebitda": 14.597
+    },
+    {
+      "ticker": "LT.NS",
+      "sector": "Industrials",
+      "currency": "INR",
+      "last_close": 4097.5,
+      "ret_1d": -0.0096676737,
+      "ret_5d": -0.0078692494,
+      "ret_21d": -0.0209080048,
+      "realised_vol_30d": 0.2084608451,
+      "high_52w": 4375.3642578125,
+      "pct_from_52w_high": -0.0635065429,
+      "market_cap_bn": 5637.69773644,
+      "pe": 31.734047,
+      "ev_ebitda": 17.621
+    },
+    {
+      "ticker": "RELIANCE.NS",
+      "sector": "Energy",
+      "currency": "INR",
+      "last_close": 1280.6999511719,
+      "ret_1d": 0.0014856915,
+      "ret_5d": -0.045393579,
+      "ret_21d": -0.0409615638,
+      "realised_vol_30d": 0.3623790865,
+      "high_52w": 1584.9718017578,
+      "pct_from_52w_high": -0.1919730372,
+      "market_cap_bn": 17331.0370428792,
+      "pe": 21.1058,
+      "ev_ebitda": 11.56
+    },
+    {
+      "ticker": "TCS.NS",
+      "sector": "Technology",
+      "currency": "INR",
+      "last_close": 2654.8000488281,
+      "ret_1d": -0.0057301405,
+      "ret_5d": 0.0427337191,
+      "ret_21d": 0.0739047546,
+      "realised_vol_30d": 0.3145384788,
+      "high_52w": 3187.3376464844,
+      "pct_from_52w_high": -0.167079129,
+      "market_cap_bn": 9605.2989194508,
+      "pe": 18.58563,
+      "ev_ebitda": 12.738
+    }
+  ],
+  "headlines": [
+    {
+      "url_hash": "42afd276920c0291",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Pricey Indian stocks vulnerable to higher rates: Spark Capital's Rama Rao",
+      "published_at": "2026-12-11T05:43:07.000",
+      "url": "https://www.business-standard.com/markets/interviews/pricey-indian-stocks-vulnerable-to-higher-rates-spark-capital-s-rama-rao-126121100200_1.html",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "7b617c867ca62cbc",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Auto stocks outperform; Eicher Motors hits new; Tata Motors PV, M&M gain 2%",
+      "published_at": "2026-12-11T05:40:12.000",
+      "url": "https://www.business-standard.com/markets/news/auto-stocks-outperform-eicher-motors-hits-new-tata-motors-pv-m-m-gain-2-126121100281_1.html",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "c6b553e04095b785",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Asian stocks tumble as US inflation data, AI concerns trigger selloff",
+      "published_at": "2026-12-11T05:36:08.000",
+      "url": "https://www.business-standard.com/markets/news/asian-stocks-tumble-as-us-inflation-data-ai-concerns-trigger-selloff-126121100282_1.html",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "0c83f5d2fac45957",
+      "ticker": "RELIANCE.NS",
+      "source": "Business Standard Markets",
+      "title": "RIL stock down 9% from Nov high; Brokerages turn cautious; what charts say?",
+      "published_at": "2026-12-11T05:27:47.000",
+      "url": "https://www.business-standard.com/markets/news/ril-stock-down-9-from-nov-high-brokerages-turn-cautious-what-charts-say-126121000765_1.html",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "764efeae9ef639f7",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "AU Small Finance Bank shares jump 3% after record \u20b96,000-crore QIP",
+      "published_at": "2026-12-11T05:08:20.000",
+      "url": "https://www.business-standard.com/markets/news/au-small-finance-bank-shares-jump-3-after-record-6-000-crore-qip-126121100257_1.html",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "02105004027d858c",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "One Mobikwik Solutions share price zooms 12% on heavy volume",
+      "published_at": "2026-12-11T05:05:31.000",
+      "url": "https://www.business-standard.com/markets/news/one-mobikwik-solutions-share-price-zooms-12-on-heavy-volume-126121100256_1.html",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "bdf76c8f90b03812",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Ride-hailing company InDrive eyes IPO in early 2027",
+      "published_at": "2026-12-11T04:52:39.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/ride-hailing-company-indrive-eyes-ipo-in-early-2027/articleshow/136642930.cms",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "67dcc5d099d23221",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Quiet debut: Integris Medtech shares list at 1% premium over IPO price",
+      "published_at": "2026-12-11T04:44:48.000",
+      "url": "https://www.business-standard.com/markets/news/quiet-debut-integris-medtech-shares-list-at-1-premium-over-ipo-price-126121100222_1.html",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "3c7d8efe68edaa73",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "NSE share price extends rally, gains 2%; up 52% from October low",
+      "published_at": "2026-12-11T04:43:42.000",
+      "url": "https://www.business-standard.com/markets/news/nse-share-price-extends-rally-gains-2-up-52-from-october-low-126121000723_1.html",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "9ae34a70d051e258",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Travelstack Tech shares list on tepid note, down 0.6% vs IPO price",
+      "published_at": "2026-12-11T04:37:44.000",
+      "url": "https://www.business-standard.com/markets/news/travelstack-tech-shares-list-on-tepid-note-down-0-6-vs-ipo-price-126121100217_1.html",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "f03ec4cd7c769f1b",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Nasdaq readies for 23x7 digital trading",
+      "published_at": "2026-12-11T04:34:46.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-readies-for-23x7-digital-trading/articleshow/136642680.cms",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "c024c0723c26aa20",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "TMC Transformers shares list at over 9% premium over IPO price",
+      "published_at": "2026-12-11T04:33:35.000",
+      "url": "https://www.business-standard.com/markets/news/tmc-transformers-shares-list-at-over-9-premium-over-ipo-price-126121100204_1.html",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "96a8adf10742974a",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Carborundum Universal surges 13%; what's driving Murugappa Group stock?",
+      "published_at": "2026-12-11T04:25:07.000",
+      "url": "https://www.business-standard.com/markets/news/carborundum-universal-surges-13-what-s-driving-murugappa-group-stock-126121100181_1.html",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "862e99482abb3bd5",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Graphite India among 4 stocks closing below VWAP",
+      "published_at": "2026-12-11T03:47:46.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/graphite-india-among-4-stocks-closing-below-vwap/slideshow/136642038.cms",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "7b3096cd7ee1f19e",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Swiggy among 4 Nifty 500 stocks showing RSI trending up",
+      "published_at": "2026-12-11T03:41:07.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-among-4-nifty-500-stocks-showing-rsi-trending-up/slideshow/136641911.cms",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "2767e36f413b8ef8",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Global credit markets brace for record debt supply in 2027",
+      "published_at": "2026-12-11T03:29:31.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-credit-markets-brace-for-record-debt-supply-in-2027/articleshow/136641651.cms",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "3b57782f697aa955",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Advent-backed Svatantra Microfin sets \u20b9104-110 price band for \u20b92,115 cr IPO",
+      "published_at": "2026-12-11T03:29:13.000",
+      "url": "https://www.business-standard.com/markets/ipo/advent-backed-svatantra-microfin-sets-104-110-price-band-for-2-115-cr-ipo-126121100108_1.html",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "6b430f2d5b5d9f40",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "OYO IPO Allotment Live Updates: OYO's Rs 3,350 crore IPO opens for subscription. Check price band, valuation and other key details",
+      "published_at": "2026-12-11T03:23:22.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/oyo-ipo-allotment-status-live-updates-prism-oyo-ipo-subscription-price-band-listing-date-etmarkets-latest-news/liveblog/136641894.cms",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "1ab0d46df412b85c",
+      "ticker": "RELIANCE.NS",
+      "source": "Economic Times Markets",
+      "title": "Negative breakout: These 5 stocks closed below their 200-DMAs",
+      "published_at": "2026-12-11T03:05:08.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-5-stocks-close-below-their-200-day-moving-averages/slideshow/136641422.cms",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "4f65c0f10e4058bd",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Stock Market LIVE: Sensex stuck in range, down 200 pts; Nifty around 25,650; PC Jeweller falls 5%",
+      "published_at": "2026-12-11T02:47:02.000",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "f9af17f62457d86e",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Oil prices fall after US House vote to curb Iran war, Netanyahu ouster",
+      "published_at": "2026-12-11T02:31:54.000",
+      "url": "https://www.business-standard.com/markets/commodities/oil-prices-fall-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-126121100092_1.html",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "d5280095906795b0",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Gold heads for weekly drop as Fed signals more rate hikes",
+      "published_at": "2026-12-11T02:30:57.000",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-weekly-drop-as-fed-signals-more-rate-hikes/articleshow/136640780.cms",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "e5d0c4c34e1791f7",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Oyo parent PRISM allots \u20b91,507 cr shares to anchor investors ahead of IPO",
+      "published_at": "2026-12-11T02:30:42.000",
+      "url": "https://www.business-standard.com/markets/ipo/oyo-parent-prism-allots-1-507-cr-shares-to-anchor-investors-ahead-of-ipo-126121100017_1.html",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "54a40ad0623aa05f",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Tech charts, derivatives data hint at bearish bias for Nifty: Analysts",
+      "published_at": "2026-12-11T02:11:59.000",
+      "url": "https://www.business-standard.com/markets/news/tech-charts-derivatives-data-hint-at-bearish-bias-for-nifty-analysts-126121100090_1.html",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    },
+    {
+      "url_hash": "696f9b4644aa753e",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Stocks to watch: SAIL, Adani Green, DCB Bank, AU SFB, Gland Pharma, Ola",
+      "published_at": "2026-12-11T01:58:00.000",
+      "url": "https://www.business-standard.com/markets/news/stocks-to-watch-sail-adani-green-dcb-bank-au-sfb-gland-pharma-ola-126121001502_1.html",
+      "fetched_at": "2026-12-11T06:01:03.230"
+    }
+  ]
+}
