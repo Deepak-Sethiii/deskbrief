@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-15T10:12:53.788728+00:00",
+  "commentary_source": "fallback",
+  "commentary": {
+    "market_tone": "Breadth was risk-off: 3 of 8 names advanced on the day.",
+    "bullets": [
+      "Best performer on the day: LT.NS at +2.05%.",
+      "Weakest on the day: INFY.NS at -2.11%.",
+      "Median one-day move across the watchlist: -0.30%.",
+      "INFY.NS sits furthest below its 52-week high, at -28.0%.",
+      "2 name(s) within 5% of the 52-week high: ICICIBANK.NS, LT.NS."
+    ],
+    "watch_items": [
+      "Highest 30-day realised volatility: RELIANCE.NS at 36.4% annualised.",
+      "60 headlines collected, 3 tagged to a watchlist name by substring match (unverified).",
+      "Commentary model was unavailable, so no qualitative read is included."
+    ],
+    "source": "deterministic-fallback (model returned unusable output twice)",
+    "source_kind": "fallback"
+  },
+  "comps": [
+    {
+      "ticker": "BHARTIARTL.NS",
+      "sector": "Communication Services",
+      "currency": "INR",
+      "last_close": 2021.1999511719,
+      "ret_1d": 0.0024301454,
+      "ret_5d": -0.0061953473,
+      "ret_21d": -0.0402659301,
+      "realised_vol_30d": 0.2448384716,
+      "high_52w": 2161.6999511719,
+      "pct_from_52w_high": -0.0649951442,
+      "market_cap_bn": 12611.1725629178,
+      "pe": 40.27097,
+      "ev_ebitda": 12.073
+    },
+    {
+      "ticker": "HDFCBANK.NS",
+      "sector": "Financial Services",
+      "currency": "INR",
+      "last_close": 874.200012207,
+      "ret_1d": -0.0009142718,
+      "ret_5d": 0.0037891695,
+      "ret_21d": 0.087313448,
+      "realised_vol_30d": 0.2617413198,
+      "high_52w": 985.3035888672,
+      "pct_from_52w_high": -0.1127607551,
+      "market_cap_bn": 13493.1900201839,
+      "pe": 19.108196,
+      "ev_ebitda": null
+    },
+    {
+      "ticker": "ICICIBANK.NS",
+      "sector": "Financial Services",
+      "currency": "INR",
+      "last_close": 1667.5,
+      "ret_1d": -0.0064942947,
+      "ret_5d": 0.00060006,
+      "ret_21d": 0.0529805669,
+      "realised_vol_30d": 0.3263283647,
+      "high_52w": 1685.0999755859,
+      "pct_from_52w_high": -0.0104444697,
+      "market_cap_bn": 11984.3721398075,
+      "pe": 20.49281,
+      "ev_ebitda": null
+    },
+    {
+      "ticker": "INFY.NS",
+      "sector": "Technology",
+      "currency": "INR",
+      "last_close": 1164.0999755859,
+      "ret_1d": -0.0211066066,
+      "ret_5d": -0.0527301225,
+      "ret_21d": 0.0197984893,
+      "realised_vol_30d": 0.3240112686,
+      "high_52w": 1616.9676513672,
+      "pct_from_52w_high": -0.2800721928,
+      "market_cap_bn": 4715.3732478504,
+      "pe": 15.500666,
+      "ev_ebitda": 982.78
+    },
+    {
+      "ticker": "ITC.NS",
+      "sector": "Consumer Defensive",
+      "currency": "INR",
+      "last_close": 299.1000061035,
+      "ret_1d": -0.0049900199,
+      "ret_5d": -0.0089462618,
+      "ret_21d": 0.0494737056,
+      "realised_vol_30d": 0.2274796406,
+      "high_52w": 388.4066772461,
+      "pct_from_52w_high": -0.2299308338,
+      "market_cap_bn": 3748.5300127006,
+      "pe": 20.02008,
+      "ev_ebitda": 14.571
+    },
+    {
+      "ticker": "LT.NS",
+      "sector": "Industrials",
+      "currency": "INR",
+      "last_close": 4261.0,
+      "ret_1d": 0.0204765896,
+      "ret_5d": 0.0242788462,
+      "ret_21d": 0.0282832668,
+      "realised_vol_30d": 0.1891812992,
+      "high_52w": 4375.3642578125,
+      "pct_from_52w_high": -0.0261382255,
+      "market_cap_bn": 5862.655291024,
+      "pe": 32.82237,
+      "ev_ebitda": 17.862
+    },
+    {
+      "ticker": "RELIANCE.NS",
+      "sector": "Energy",
+      "currency": "INR",
+      "last_close": 1271.0,
+      "ret_1d": -0.0098932396,
+      "ret_5d": -0.0422726069,
+      "ret_21d": -0.0512801028,
+      "realised_vol_30d": 0.3639738705,
+      "high_52w": 1584.9718017578,
+      "pct_from_52w_high": -0.198092989,
+      "market_cap_bn": 17199.772719085,
+      "pe": 20.945946,
+      "ev_ebitda": 11.595
+    },
+    {
+      "ticker": "TCS.NS",
+      "sector": "Technology",
+      "currency": "INR",
+      "last_close": 2630.0,
+      "ret_1d": 0.0059284758,
+      "ret_5d": -0.0139102757,
+      "ret_21d": 0.0924195223,
+      "realised_vol_30d": 0.3171473288,
+      "high_52w": 3187.337890625,
+      "pct_from_52w_high": -0.1748599959,
+      "market_cap_bn": 9515.57017234,
+      "pe": 18.43544,
+      "ev_ebitda": 12.462
+    }
+  ],
+  "headlines": [
+    {
+      "url_hash": "0041d15bd14a8ac6",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Laurus Labs market cap tops \u20b91.5 trn; stock zooms 200% in 9 months",
+      "published_at": "2026-12-15T09:25:23.000",
+      "url": "https://www.business-standard.com/markets/news/laurus-labs-market-cap-tops-1-5-trn-stock-zooms-200-in-9-months-126121500675_1.html",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "26a6196c2980e96d",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "NDR InvIT's \u20b9750 crore IPO to open on Dec 18, sets price band at \u20b9144-145",
+      "published_at": "2026-12-15T09:19:52.000",
+      "url": "https://www.business-standard.com/markets/ipo/ndr-invit-s-750-crore-ipo-to-open-on-dec-18-sets-price-band-at-144-145-126121500640_1.html",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "c24ad359b9a6b3e2",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Can capacity expansion cement UltraTech's leadership? Brokerages decode",
+      "published_at": "2026-12-15T09:07:53.000",
+      "url": "https://www.business-standard.com/markets/news/can-capacity-expansion-cement-ultratech-s-leadership-brokerages-decode-126121500649_1.html",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "04ed442e9c50a367",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Pernod Ricard India likely to file papers for $1 billion IPO in December",
+      "published_at": "2026-12-15T08:59:37.000",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricard-india-likely-to-file-papers-for-1-billion-ipo-in-december/articleshow/136752356.cms",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "292e85a8d22f7121",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Wockhardt jumps nearly 3% on launching anti-bacterial drug Zaynich in India",
+      "published_at": "2026-12-15T08:40:29.000",
+      "url": "https://www.business-standard.com/markets/news/wockhardt-jumps-nearly-3-on-launching-anti-bacterial-drug-zaynich-in-india-126121500621_1.html",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "5a76394c4a8b5019",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Nifty 50 stocks: Tech Mahindra, Eicher, Apollo Hospitals hit record highs",
+      "published_at": "2026-12-15T08:02:51.000",
+      "url": "https://www.business-standard.com/markets/news/nifty-50-stocks-tech-mahindra-eicher-apollo-hospitals-hit-record-highs-on-tuesday-126121500551_1.html",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "cc02499aaa7662ed",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "10 fastest wealth creating smallcap multibagger stocks that delivered up to 99% return CAGR in 5 years. Do you own any?",
+      "published_at": "2026-12-15T07:48:18.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/10-fastest-wealth-creating-smallcap-multibagger-stocks-that-delivered-up-to-99-return-cagr-in-5-years-do-you-own-any/slideshow/136751540.cms",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "f04de785fa48356c",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Gems & jewellery stocks rally on India-US trade deal; Vaibhav Global up 15%",
+      "published_at": "2026-12-15T07:37:27.000",
+      "url": "https://www.business-standard.com/markets/news/gems-jewellery-stocks-rally-on-india-us-trade-deal-vaibhav-global-up-15-126121500537_1.html",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "813f0f2f133ab17d",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Vodafone Idea snaps 5-day losing run, jumps 5%; what's driving the stock?",
+      "published_at": "2026-12-15T07:19:48.000",
+      "url": "https://www.business-standard.com/markets/news/vodafone-idea-share-price-snaps-5-day-losing-run-jumps-5-what-s-driving-the-stock-126121500506_1.html",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "af496a61f81aa23d",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Pernod Ricard India plans up to $1 billion IPO, may file papers this month",
+      "published_at": "2026-12-15T06:48:24.000",
+      "url": "https://www.business-standard.com/markets/ipo/pernod-ricard-india-plans-up-to-1-billion-ipo-may-file-papers-this-month-126121500472_1.html",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "c1bcb9c5d7b4f7eb",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Sun Pharma shares rally 5% in 3 days, near record high; here's why",
+      "published_at": "2026-12-15T06:44:23.000",
+      "url": "https://www.business-standard.com/markets/news/sun-pharma-shares-rally-5-in-3-days-near-record-high-here-s-why-126121500439_1.html",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "9815e38b9baf9979",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Markets await finer details of India-US trade deal: Nilesh Shah, Kotak AMC",
+      "published_at": "2026-12-15T06:37:47.000",
+      "url": "https://www.business-standard.com/markets/news/markets-await-finer-details-of-india-us-trade-deal-nilesh-shah-kotak-amc-126121500454_1.html",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "8d37f60ee81bcc54",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "India-US trade deal winners? 6 sectors, 50 listed companies that could become big beneficiaries",
+      "published_at": "2026-12-15T06:34:01.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-us-trade-deal-winners-6-sectors-50-listed-companies-that-could-become-big-beneficiaries/slideshow/136749276.cms",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "02c2af130a5b857a",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "SAT dismisses SpiceJet appeal against BSE's suspension of share trading",
+      "published_at": "2026-12-15T06:25:00.000",
+      "url": "https://www.business-standard.com/companies/news/sat-dismisses-spicejet-appeal-against-bse-s-suspension-of-share-trading-126121500433_1.html",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "3d5e43291700d967",
+      "ticker": "HDFCBANK.NS",
+      "source": "Economic Times Markets",
+      "title": "HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal Oswal study shows. See full list",
+      "published_at": "2026-12-15T06:19:22.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-tcs-among-10-most-attractive-stocks-to-bet-on-motilal-oswal-study-shows-see-full-list/slideshow/136748749.cms",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "7329acce04aacd8d",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Adani Ports, BEL among Motilal Oswal\u2019s top 10 least attractive stocks. Do you own any?",
+      "published_at": "2026-12-15T06:08:21.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-ports-bel-among-motilal-oswals-top-10-least-attractive-stocks-do-you-own-any/slideshow/136748517.cms",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "8f840fc3aeed3b78",
+      "ticker": "TCS.NS",
+      "source": "Economic Times Markets",
+      "title": "Nifty 50 beaters! These 5 large-cap stocks have stayed ahead across 1, 3 and 6 months. Are they in your portfolio?",
+      "published_at": "2026-12-15T06:00:17.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-50-beaters-these-5-large-cap-stocks-have-stayed-ahead-across-1-3-and-6-months-are-they-in-your-portfolio/slideshow/136748248.cms",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "959be77e615d24f6",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Can Oracle's AI boom sustain its strong revenue growth?",
+      "published_at": "2026-12-15T05:45:40.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-oracles-ai-boom-sustain-its-strong-revenue-growth/slideshow/136747841.cms",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "34ffb7aa3c398e66",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Poonawalla Fincorp shares gain 3%, hit 52-week high in weak market",
+      "published_at": "2026-12-15T05:40:04.000",
+      "url": "https://www.business-standard.com/markets/news/poonawalla-fincorp-gains-3-hits-52-week-high-in-weak-market-126121500296_1.html",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "01cf9d0d49a4a378",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Yatra Online, ixigo shares rise up to 6% on \u20b91,081-cr stake purchase deal",
+      "published_at": "2026-12-15T05:36:24.000",
+      "url": "https://www.business-standard.com/markets/news/yatra-online-ixigo-shares-rise-up-to-6-on-1-081-cr-stake-purchase-deal-126121500335_1.html",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "9ba1d6e310ffb30f",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Will fresh engine troubles derail Boeing's stock recovery?",
+      "published_at": "2026-12-15T05:35:39.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/will-fresh-engine-troubles-derail-boeings-stock-recovery/slideshow/136747640.cms",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "31aa931087287fc5",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "KRBL, LT Foods, TCPL, FMCG-linked stocks gain up to 9% on India-US BTA",
+      "published_at": "2026-12-15T05:25:01.000",
+      "url": "https://www.business-standard.com/markets/news/krbl-lt-foods-tcpl-agri-linked-stocks-gain-up-to-5-on-india-us-bta-126121500311_1.html",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "ec0f96d668c759d0",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Gold, silver recover after sharp fall; US inflation data in focus",
+      "published_at": "2026-12-15T05:19:11.000",
+      "url": "https://www.business-standard.com/markets/commodities/gold-silver-recover-after-sharp-fall-us-inflation-data-in-focus-126121500301_1.html",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "cc3e390221617a22",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Looking to buy? These 5 JM Financial stock picks may deserve a spot in your portfolio",
+      "published_at": "2026-12-15T05:16:32.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/looking-to-buy-these-5-jm-financial-stock-picks-may-deserve-a-spot-in-your-portfolio/slideshow/136747724.cms",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    },
+    {
+      "url_hash": "e9f54b4e87bd1fb9",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Indian benchmark bond yield drops to 3-week low on easing oil, Treasury yields",
+      "published_at": "2026-12-15T05:02:18.000",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-benchmark-bond-yield-drops-to-3-week-low-on-easing-oil-treasury-yields/articleshow/136746786.cms",
+      "fetched_at": "2026-12-15T10:12:51.798"
+    }
+  ]
+}
