@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T06:02:06.328442+00:00",
+  "generated_at": "2026-12-16T21:17:59.724609+00:00",
   "commentary_source": "fallback",
   "commentary": {
     "market_tone": "Breadth was risk-off: 2 of 8 names advanced on the day.",
@@ -13,7 +13,7 @@
     ],
     "watch_items": [
       "Highest 30-day realised volatility: INFY.NS at 33.2% annualised.",
-      "60 headlines collected, 9 tagged to a watchlist name by substring match (unverified).",
+      "60 headlines collected, 6 tagged to a watchlist name by substring match (unverified).",
       "Commentary model was unavailable, so no qualitative read is included."
     ],
     "source": "deterministic-fallback (model returned unusable output twice)",
@@ -31,9 +31,9 @@
       "realised_vol_30d": 0.2439101226,
       "high_52w": 2161.6999511719,
       "pct_from_52w_high": -0.0664291894,
-      "market_cap_bn": 12591.8304255739,
-      "pe": 39.7342,
-      "ev_ebitda": 12.098
+      "market_cap_bn": 12608.6770882656,
+      "pe": 39.78736,
+      "ev_ebitda": 12.096
     },
     {
       "ticker": "HDFCBANK.NS",
@@ -46,8 +46,8 @@
       "realised_vol_30d": 0.2631046626,
       "high_52w": 985.3035888672,
       "pct_from_52w_high": -0.114486124,
-      "market_cap_bn": 13466.95050128,
-      "pe": 19.07104,
+      "market_cap_bn": 13567.277353152,
+      "pe": 19.213116,
       "ev_ebitda": null
     },
     {
@@ -61,8 +61,8 @@
       "realised_vol_30d": 0.3277060935,
       "high_52w": 1685.0999755859,
       "pct_from_52w_high": -0.0213043884,
-      "market_cap_bn": 11852.8491441056,
-      "pe": 20.252977,
+      "market_cap_bn": 11738.860211535,
+      "pe": 20.057718,
       "ev_ebitda": null
     },
     {
@@ -76,9 +76,9 @@
       "realised_vol_30d": 0.3315364011,
       "high_52w": 1616.9676513672,
       "pct_from_52w_high": -0.302336089,
-      "market_cap_bn": 4569.5494865904,
-      "pe": 14.935787,
-      "ev_ebitda": 962.024
+      "market_cap_bn": 4568.334387473,
+      "pe": 14.931816,
+      "ev_ebitda": 932.006
     },
     {
       "ticker": "ITC.NS",
@@ -91,9 +91,9 @@
       "realised_vol_30d": 0.2274696417,
       "high_52w": 388.4066772461,
       "pct_from_52w_high": -0.2273562127,
-      "market_cap_bn": 3761.0627105816,
-      "pe": 20.087015,
-      "ev_ebitda": 14.495
+      "market_cap_bn": 3743.5168570547,
+      "pe": 19.993307,
+      "ev_ebitda": 14.474
     },
     {
       "ticker": "LT.NS",
@@ -106,9 +106,9 @@
       "realised_vol_30d": 0.1920341558,
       "high_52w": 4375.3642578125,
       "pct_from_52w_high": -0.0051342823,
-      "market_cap_bn": 5989.0991888696,
-      "pe": 33.53027,
-      "ev_ebitda": 18.191
+      "market_cap_bn": 5902.55601936,
+      "pe": 33.045753,
+      "ev_ebitda": 18.303
     },
     {
       "ticker": "RELIANCE.NS",
@@ -121,9 +121,9 @@
       "realised_vol_30d": 0.1750182852,
       "high_52w": 1584.9718017578,
       "pct_from_52w_high": -0.2061688733,
-      "market_cap_bn": 17026.5564085917,
-      "pe": 20.76923,
-      "ev_ebitda": 11.503
+      "market_cap_bn": 16780.2660674,
+      "pe": 20.468801,
+      "ev_ebitda": 11.279
     },
     {
       "ticker": "TCS.NS",
@@ -136,236 +136,236 @@
       "realised_vol_30d": 0.321827423,
       "high_52w": 3187.337890625,
       "pct_from_52w_high": -0.188978361,
-      "market_cap_bn": 9352.75623403,
-      "pe": 18.120005,
-      "ev_ebitda": 12.539
+      "market_cap_bn": 9269.9020298678,
+      "pe": 17.959484,
+      "ev_ebitda": 12.202
     }
   ],
   "headlines": [
     {
-      "url_hash": "a060896a841421af",
-      "ticker": null,
-      "source": "Business Standard Markets",
-      "title": "Cipla, Laurus: 5 pharma stocks trading in 'overbought' zone; what next?",
-      "published_at": "2026-12-16T05:40:51.000",
-      "url": "https://www.business-standard.com/markets/news/cipla-glenmark-laurus-labs-5-pharma-stocks-trading-in-overbought-zone-on-charts-what-next-126121600316_1.html",
-      "fetched_at": "2026-12-16T06:02:04.353"
-    },
-    {
-      "url_hash": "7885d7a845272975",
+      "url_hash": "ae31d12e5d9ca515",
       "ticker": null,
       "source": "Economic Times Markets",
-      "title": "Indian bonds tiptoe as oil, US yields turn higher",
-      "published_at": "2026-12-16T05:33:26.000",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-tiptoe-as-oil-us-yields-turn-higher/articleshow/136778732.cms",
-      "fetched_at": "2026-12-16T06:02:04.353"
+      "title": "Carlsberg India secures Rs 1,102 crore from anchor investors; Rs 3,673-crore IPO all set to open",
+      "published_at": "2026-12-16T17:39:11.000",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-secures-rs-1102-crore-from-anchor-investors-rs-3673-crore-ipo-all-set-to-open/articleshow/136799413.cms",
+      "fetched_at": "2026-12-16T21:17:50.478"
     },
     {
-      "url_hash": "87585f64aeb8cf10",
+      "url_hash": "8582680c7aa5a0ac",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Sebi updates gold receipt norms; Svatantra Microfin IPO subscribed 37%",
+      "published_at": "2026-12-16T17:24:00.000",
+      "url": "https://www.business-standard.com/markets/news/sebi-updates-gold-receipt-norms-svatantra-microfin-ipo-subscribed-37-126121601650_1.html",
+      "fetched_at": "2026-12-16T21:17:50.478"
+    },
+    {
+      "url_hash": "c875ad8771b99663",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "US, EU trade deals fail to lift market sentiment as investors await details",
+      "published_at": "2026-12-16T17:18:36.000",
+      "url": "https://www.business-standard.com/markets/news/us-eu-trade-deals-fail-to-lift-market-sentiment-as-investors-await-details-126121601100_1.html",
+      "fetched_at": "2026-12-16T21:17:50.478"
+    },
+    {
+      "url_hash": "934f4feedc804575",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Indices fall as Fed rate-hike fears hit IT, banking sector concerns mount",
+      "published_at": "2026-12-16T17:11:35.000",
+      "url": "https://www.business-standard.com/markets/news/indices-fall-as-fed-rate-hike-fears-hit-it-banking-sector-concerns-mount-126121601057_1.html",
+      "fetched_at": "2026-12-16T21:17:50.478"
+    },
+    {
+      "url_hash": "997b673d119fdffd",
       "ticker": null,
       "source": "Economic Times Markets",
-      "title": "Cathie Wood buys the dip in Absci after massive stock plunge",
-      "published_at": "2026-12-16T05:23:30.000",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/cathie-wood-buys-the-dip-in-absci-after-massive-stock-plunge/slideshow/136778704.cms",
-      "fetched_at": "2026-12-16T06:02:04.353"
+      "title": "Market Trading Guide: Lupin, Allied Blenders among 5 stocks to buy on Thursday for strong returns",
+      "published_at": "2026-12-16T16:01:21.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-lupin-allied-blenders-among-5-stocks-to-buy-on-thursday-for-strong-returns/slideshow/136797122.cms",
+      "fetched_at": "2026-12-16T21:17:50.478"
     },
     {
-      "url_hash": "af707d34bb0cf5d7",
-      "ticker": null,
-      "source": "Business Standard Markets",
-      "title": "Data Patterns surges 7% in weak market; what's driving defence stock?",
-      "published_at": "2026-12-16T05:20:15.000",
-      "url": "https://www.business-standard.com/markets/news/data-patterns-surges-7-in-weak-market-what-s-driving-the-defence-stock-126121600265_1.html",
-      "fetched_at": "2026-12-16T06:02:04.353"
-    },
-    {
-      "url_hash": "baa1baa5a255fd95",
-      "ticker": null,
-      "source": "Business Standard Markets",
-      "title": "InCred Holdings debuts on a tepid note; lists at 0.8% discount to IPO price",
-      "published_at": "2026-12-16T05:06:26.000",
-      "url": "https://www.business-standard.com/markets/news/incred-holdings-debuts-on-a-tepid-note-lists-at-0-8-discount-to-ipo-price-126121600258_1.html",
-      "fetched_at": "2026-12-16T06:02:04.353"
-    },
-    {
-      "url_hash": "0d27aef16323fca7",
-      "ticker": "HDFCBANK.NS",
-      "source": "Economic Times Markets",
-      "title": "HDFC Bank, Maruti among 10 stocks with fresh \u2018buy\u2019 calls offering up to 36% upside",
-      "published_at": "2026-12-16T05:00:56.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-maruti-among-10-stocks-with-fresh-buy-calls-offering-up-to-36-upside/slideshow/136778249.cms",
-      "fetched_at": "2026-12-16T06:02:04.353"
-    },
-    {
-      "url_hash": "9c5d60af285e37b9",
+      "url_hash": "f1350288d14b99b9",
       "ticker": null,
       "source": "Economic Times Markets",
-      "title": "Rupee falls by 11 paise to 92.10 against US dollar in early trade",
-      "published_at": "2026-12-16T04:57:33.000",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-by-11-paise-to-92-10-against-us-dollar-in-early-trade/articleshow/136778000.cms",
-      "fetched_at": "2026-12-16T06:02:04.353"
+      "title": "S&P 500, Nasdaq rise as chip stocks rebound, Micron jumps 6% on Apple deal",
+      "published_at": "2026-12-16T15:03:12.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-open-as-ai-sector-recovers/articleshow/136795417.cms",
+      "fetched_at": "2026-12-16T21:17:50.478"
     },
     {
-      "url_hash": "168232f6999c1b77",
-      "ticker": "BHARTIARTL.NS",
-      "source": "Economic Times Markets",
-      "title": "Data Patterns among 5 companies to raise dividend per share for three straight years",
-      "published_at": "2026-12-16T04:57:03.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/data-patterns-among-5-companies-to-raise-dividend-per-share-for-three-straight-years/slideshow/136778509.cms",
-      "fetched_at": "2026-12-16T06:02:04.353"
-    },
-    {
-      "url_hash": "c04704bb0ccf675b",
-      "ticker": "RELIANCE.NS",
-      "source": "Economic Times Markets",
-      "title": "\u200bJefferies trims weight in Reliance, exits 5 stocks and adds 3 in latest model portfolio rejig. See full list of changes",
-      "published_at": "2026-12-16T04:34:30.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/slideshow/136777897.cms",
-      "fetched_at": "2026-12-16T06:02:04.353"
-    },
-    {
-      "url_hash": "681398976e565f31",
+      "url_hash": "86fbb1516f85419c",
       "ticker": null,
       "source": "Business Standard Markets",
-      "title": "Bank of Maharashtra shares plunge 10% as state announces farmer relief package",
-      "published_at": "2026-12-16T04:34:13.000",
-      "url": "https://www.business-standard.com/markets/news/bom-shares-plunge-10-as-state-announces-farmer-relief-package-126121600220_1.html",
-      "fetched_at": "2026-12-16T06:02:04.353"
+      "title": "Maharashtra farm relief package, pension liabilities hit PSU bank stocks",
+      "published_at": "2026-12-16T14:31:35.000",
+      "url": "https://www.business-standard.com/markets/news/maharashtra-farm-relief-package-pension-liabilities-hit-psu-bank-stocks-126121601293_1.html",
+      "fetched_at": "2026-12-16T21:17:50.478"
     },
     {
-      "url_hash": "aaccd5d615691a03",
-      "ticker": "LT.NS",
-      "source": "Business Standard Markets",
-      "title": "Larsen & Toubro gains 2%; stock nears record high after 20% rally in 2 mths",
-      "published_at": "2026-12-16T04:23:55.000",
-      "url": "https://www.business-standard.com/markets/news/larsen-toubro-gains-2-stock-nears-record-high-after-20-rally-in-2-months-126121600193_1.html",
-      "fetched_at": "2026-12-16T06:02:04.353"
-    },
-    {
-      "url_hash": "fa35d2537fcf550e",
+      "url_hash": "59648a798cf34be5",
       "ticker": null,
       "source": "Business Standard Markets",
-      "title": "India earnings to outpace EM; Jefferies sees Nifty at 29,500 by Dec.'27",
-      "published_at": "2026-12-16T04:09:42.000",
-      "url": "https://www.business-standard.com/markets/news/india-earnings-to-outpace-em-jefferies-sees-nifty-at-29-500-by-dec-27-126121600188_1.html",
-      "fetched_at": "2026-12-16T06:02:04.353"
+      "title": "Sebi bars market entities from associating with IPO grey market platforms",
+      "published_at": "2026-12-16T14:10:29.000",
+      "url": "https://www.business-standard.com/markets/ipo/sebi-bars-market-entities-from-associating-with-ipo-grey-market-platforms-126121601255_1.html",
+      "fetched_at": "2026-12-16T21:17:50.478"
     },
     {
-      "url_hash": "33ebf643597de870",
-      "ticker": "ICICIBANK.NS",
-      "source": "Economic Times Markets",
-      "title": "Nifty's next bull run? ICICI Direct flags key signals for 2027",
-      "published_at": "2026-12-16T04:03:57.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/niftys-next-bull-run-icici-direct-flags-key-signals-for-2027/slideshow/136777331.cms",
-      "fetched_at": "2026-12-16T06:02:04.353"
-    },
-    {
-      "url_hash": "891ad03ad50ce242",
+      "url_hash": "3a46eef03d47ff8d",
       "ticker": null,
       "source": "Economic Times Markets",
-      "title": "Acme Solar Holdings among 5 stocks that dropped below their VWAPs",
-      "published_at": "2026-12-16T03:58:18.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/acme-solar-holdings-among-5-stocks-that-dropped-below-their-vwaps/slideshow/136777177.cms",
-      "fetched_at": "2026-12-16T06:02:04.353"
+      "title": "European luxury stocks hit four-year lows as 2027 recovery hopes fade",
+      "published_at": "2026-12-16T14:09:57.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-luxury-stocks-hit-four-year-lows-as-2027-recovery-hopes-fade/articleshow/136793862.cms",
+      "fetched_at": "2026-12-16T21:17:50.478"
     },
     {
-      "url_hash": "eba410f06db39281",
+      "url_hash": "e80e231e88a74844",
       "ticker": null,
       "source": "Economic Times Markets",
-      "title": "Jubilant FoodWorks among 6 stocks showing RSI trending up",
-      "published_at": "2026-12-16T03:51:39.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/jubilant-foodworks-among-6-stocks-showing-rsi-trending-up/slideshow/136777102.cms",
-      "fetched_at": "2026-12-16T06:02:04.353"
+      "title": "India swaps fiscal 2028-maturity bonds with central bank for longer-dated securities",
+      "published_at": "2026-12-16T13:28:42.000",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-swaps-fiscal-2028-maturity-bonds-with-central-bank-for-longer-dated-securities/articleshow/136792627.cms",
+      "fetched_at": "2026-12-16T21:17:50.478"
     },
     {
-      "url_hash": "30a1c18109bfb314",
-      "ticker": null,
-      "source": "Business Standard Markets",
-      "title": "Swiggy's $1 billion rally needs profit proof to sustain its revival",
-      "published_at": "2026-12-16T03:47:08.000",
-      "url": "https://www.business-standard.com/companies/news/swiggy-s-1-billion-rally-needs-profit-proof-to-sustain-its-revival-126121600169_1.html",
-      "fetched_at": "2026-12-16T06:02:04.353"
-    },
-    {
-      "url_hash": "78decf4986f975cc",
+      "url_hash": "e94b272446fa9f08",
       "ticker": null,
       "source": "Economic Times Markets",
-      "title": "Gold, silver slide up to 2% on MCX amid rising US Fed rate hike bets: Gold Silver Prices Live Updates",
-      "published_at": "2026-12-16T03:42:00.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136777005.cms",
-      "fetched_at": "2026-12-16T06:02:04.353"
+      "title": "HSBC takes $8.5 billion equity hit in change to how it values BoCom stake",
+      "published_at": "2026-12-16T13:26:58.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/hsbc-takes-8-5-billion-equity-hit-in-change-to-how-it-values-bocom-stake/articleshow/136792573.cms",
+      "fetched_at": "2026-12-16T21:17:50.478"
     },
     {
-      "url_hash": "5fde5a7bfc16cbb2",
-      "ticker": null,
-      "source": "Business Standard Markets",
-      "title": "Svatantra Microfin IPO review: Should you bid for Ananya Birla-led offer?",
-      "published_at": "2026-12-16T03:41:48.000",
-      "url": "https://www.business-standard.com/markets/news/svatantra-microfin-ipo-review-should-you-bid-for-ananya-birla-led-offer-126121600165_1.html",
-      "fetched_at": "2026-12-16T06:02:04.353"
-    },
-    {
-      "url_hash": "d15536217c0b297b",
-      "ticker": null,
-      "source": "Business Standard Markets",
-      "title": "Sillverton Industries IPO: Here's what analysts recommend on \u20b9425-cr offer",
-      "published_at": "2026-12-16T03:21:43.000",
-      "url": "https://www.business-standard.com/markets/news/sillverton-industries-ipo-here-s-what-analysts-recommend-on-425-cr-offer-126121600143_1.html",
-      "fetched_at": "2026-12-16T06:02:04.353"
-    },
-    {
-      "url_hash": "746fb077b62f890d",
-      "ticker": null,
-      "source": "Business Standard Markets",
-      "title": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl",
-      "published_at": "2026-12-16T03:06:05.000",
-      "url": "https://www.business-standard.com/markets/news/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl-126121600101_1.html",
-      "fetched_at": "2026-12-16T06:02:04.353"
-    },
-    {
-      "url_hash": "6dff106a3e3cfe05",
+      "url_hash": "5131c605be08e92b",
       "ticker": null,
       "source": "Economic Times Markets",
-      "title": "Negative Breakout: These 8 stocks closed below their 200-DMAs",
-      "published_at": "2026-12-16T02:59:17.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-8-stocks-closed-below-their-200-dmas/slideshow/136776402.cms",
-      "fetched_at": "2026-12-16T06:02:04.353"
+      "title": "Veritas Finance shares drop nearly 11 pc in market debut trade",
+      "published_at": "2026-12-16T13:24:33.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/veritas-finance-shares-drop-nearly-11-pc-in-market-debut-trade/articleshow/136792444.cms",
+      "fetched_at": "2026-12-16T21:17:50.478"
     },
     {
-      "url_hash": "c49432e8b63fd6e4",
+      "url_hash": "aef68cd64af8ef57",
       "ticker": null,
       "source": "Economic Times Markets",
-      "title": "Nvidia plunges 50% from high as Huang scrutiny lingers over firm",
-      "published_at": "2026-12-16T02:51:37.000",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm/articleshow/136775999.cms",
-      "fetched_at": "2026-12-16T06:02:04.353"
+      "title": "InCred Holdings shares bounce back after tepid debut; end 8.5 pc higher",
+      "published_at": "2026-12-16T13:21:47.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/incred-holdings-shares-bounce-back-after-tepid-debut-end-8-5-pc-higher/articleshow/136792336.cms",
+      "fetched_at": "2026-12-16T21:17:50.478"
     },
     {
-      "url_hash": "eb72c9af369c6bb9",
+      "url_hash": "7c45018d780684b5",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Mahindra Lifespace leases 41-acre Chennai land parcel to Princeton Digital Group",
+      "published_at": "2026-12-16T13:16:38.000",
+      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/mahindra-lifespace-leases-41-acre-chennai-land-parcel-to-princeton-digital-group/articleshow/136792276.cms",
+      "fetched_at": "2026-12-16T21:17:50.478"
+    },
+    {
+      "url_hash": "2592cf3b328c1a54",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Nexus Select Trust acquires City Centre Mall in Patna from Ambuja Neotia Group for Rs 975 cr",
+      "published_at": "2026-12-16T13:13:16.000",
+      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/nexus-select-trust-acquires-city-centre-mall-in-patna-from-ambuja-neotia-group-for-rs-975-cr/articleshow/136792165.cms",
+      "fetched_at": "2026-12-16T21:17:50.478"
+    },
+    {
+      "url_hash": "13d31aace1a6a08f",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Dow Jones Live Updates: Nasdaq, S&P 500 jump over 1% as tech stocks extend gains",
+      "published_at": "2026-12-16T13:02:52.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-oracle-anthropic-meta-microsoft-chip-ai-golman-sachs-inflation-gold-brent-crude-oil-prices-december-16-2026/liveblog/136792000.cms",
+      "fetched_at": "2026-12-16T21:17:50.478"
+    },
+    {
+      "url_hash": "90a3f979f94cc7e3",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Indian bonds fall, hit by higher oil prices, US yields",
+      "published_at": "2026-12-16T12:55:19.000",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-fall-hit-by-higher-oil-prices-us-yields/articleshow/136791620.cms",
+      "fetched_at": "2026-12-16T21:17:50.478"
+    },
+    {
+      "url_hash": "7cfec59166bfdb44",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Gold, silver prices tank 30% from all-time peak in 2026, but Indian gold ETFs buck the global trend. Here\u2019s why",
+      "published_at": "2026-12-16T12:37:05.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/gold-silver-prices-tank-30-from-all-time-peak-in-2026-but-indian-gold-etfs-buck-the-global-trend-heres-why/slideshow/136791230.cms",
+      "fetched_at": "2026-12-16T21:17:50.478"
+    },
+    {
+      "url_hash": "425d82a83f82a8c1",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Vishal Mega Mart among 5 stocks hitting 52-week low; slipped up to 17% in a month",
+      "published_at": "2026-12-16T12:08:47.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/vishal-mega-mart-among-5-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/136790402.cms",
+      "fetched_at": "2026-12-16T21:17:50.478"
+    },
+    {
+      "url_hash": "fedb93e68a04c4aa",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "How Sebi is rewriting market rules to attract foreign investors",
+      "published_at": "2026-12-16T11:55:35.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/how-sebi-is-rewriting-market-rules-to-attract-foreign-investors/slideshow/136790084.cms",
+      "fetched_at": "2026-12-16T21:17:50.478"
+    },
+    {
+      "url_hash": "50b8ff17d322a5df",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Rupee sheds 12 paise to settle at 92.11 against US dollar",
+      "published_at": "2026-12-16T11:09:39.000",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-sheds-12-paise-to-settle-at-92-11-against-us-dollar/articleshow/136788176.cms",
+      "fetched_at": "2026-12-16T21:17:50.478"
+    },
+    {
+      "url_hash": "e41c69e2eea214d8",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Warren Buffett\u2019s will explained: Who gets what from legendary investor\u2019s fortune?",
+      "published_at": "2026-12-16T10:52:01.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/warren-buffetts-will-explained-who-gets-what-from-legendary-investors-fortune/slideshow/136788152.cms",
+      "fetched_at": "2026-12-16T21:17:50.478"
+    },
+    {
+      "url_hash": "bf5e6b428aac293e",
       "ticker": null,
       "source": "Business Standard Markets",
-      "title": "Oil prices edge higher after unexpected decline in US stockpiles",
-      "published_at": "2026-12-16T02:43:23.000",
-      "url": "https://www.business-standard.com/markets/commodities/oil-prices-edge-higher-after-unexpected-decline-in-us-stockpiles-126121600098_1.html",
-      "fetched_at": "2026-12-16T06:02:04.353"
+      "title": "India should not legalise crypto yet, says parliamentary panel chief",
+      "published_at": "2026-12-16T10:06:34.000",
+      "url": "https://www.business-standard.com/markets/cryptocurrency/india-should-not-legalise-crypto-yet-says-parliamentary-panel-chief-126121600725_1.html",
+      "fetched_at": "2026-12-16T21:17:50.478"
     },
     {
-      "url_hash": "2ec2f2aa3f25330c",
+      "url_hash": "0cd3ec01d07ea4a0",
       "ticker": null,
-      "source": "Business Standard Markets",
-      "title": "Stocks to watch: Maruti, Bajaj Healthcare, Juniper Hotels & Jai Balaji Inds",
-      "published_at": "2026-12-16T02:36:52.000",
-      "url": "https://www.business-standard.com/markets/news/stocks-to-watch-december-16-maruti-bajaj-healthcare-juniper-hotels-jai-balaji-inds-126121600109_1.html",
-      "fetched_at": "2026-12-16T06:02:04.353"
+      "source": "Economic Times Markets",
+      "title": "Welspun, Avalon among 7 stocks with highest US exposure. Motilal Oswal sees trade deal opportunity",
+      "published_at": "2026-12-16T09:52:53.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/welspun-avalon-among-7-stocks-with-highest-us-exposure-motilal-oswal-sees-trade-deal-opportunity/slideshow/136785725.cms",
+      "fetched_at": "2026-12-16T21:17:50.478"
     },
     {
-      "url_hash": "51335aa89df6697b",
-      "ticker": "LT.NS",
-      "source": "Business Standard Markets",
-      "title": "Ather Energy, Laurus Labs, L&T top stock ideas by Motilal Oswal; here's why",
-      "published_at": "2026-12-16T02:23:35.000",
-      "url": "https://www.business-standard.com/markets/news/ather-energy-laurus-labs-l-t-top-stock-ideas-by-motilal-oswal-here-s-why-126121600104_1.html",
-      "fetched_at": "2026-12-16T06:02:04.353"
+      "url_hash": "d7a766232258d59b",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Carlsberg India IPO: Is this beer stock worth a toast?",
+      "published_at": "2026-12-16T09:41:01.000",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-ipo-is-this-beer-stock-worth-a-toast/videoshow/136785118.cms",
+      "fetched_at": "2026-12-16T21:17:50.478"
     }
   ]
 }
