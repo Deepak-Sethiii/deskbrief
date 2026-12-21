@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-21T21:13:04.308256+00:00",
+  "commentary_source": "fallback",
+  "commentary": {
+    "market_tone": "Breadth was risk-on: 5 of 8 names advanced on the day.",
+    "bullets": [
+      "Best performer on the day: TCS.NS at +1.80%.",
+      "Weakest on the day: BHARTIARTL.NS at -1.75%.",
+      "Median one-day move across the watchlist: +0.18%.",
+      "INFY.NS sits furthest below its 52-week high, at -32.0%.",
+      "2 name(s) within 5% of the 52-week high: ICICIBANK.NS, LT.NS."
+    ],
+    "watch_items": [
+      "Highest 30-day realised volatility: INFY.NS at 33.7% annualised.",
+      "60 headlines collected, 4 tagged to a watchlist name by substring match (unverified).",
+      "Commentary model was unavailable, so no qualitative read is included."
+    ],
+    "source": "deterministic-fallback (model returned unusable output twice)",
+    "source_kind": "fallback"
+  },
+  "comps": [
+    {
+      "ticker": "BHARTIARTL.NS",
+      "sector": "Communication Services",
+      "currency": "INR",
+      "last_close": 2002.4000244141,
+      "ret_1d": -0.017468094,
+      "ret_5d": -0.0106719247,
+      "ret_21d": -0.060787981,
+      "realised_vol_30d": 0.2249786412,
+      "high_52w": 2161.6999511719,
+      "pct_from_52w_high": -0.0736919694,
+      "market_cap_bn": 12584.3432399658,
+      "pe": 40.1853,
+      "ev_ebitda": 12.076
+    },
+    {
+      "ticker": "HDFCBANK.NS",
+      "sector": "Financial Services",
+      "currency": "INR",
+      "last_close": 876.450012207,
+      "ret_1d": -0.0011965673,
+      "ret_5d": 0.0101423241,
+      "ret_21d": 0.0845139958,
+      "realised_vol_30d": 0.2482762495,
+      "high_52w": 985.3035888672,
+      "pct_from_52w_high": -0.1104771949,
+      "market_cap_bn": 13405.5654270758,
+      "pe": 19.003283,
+      "ev_ebitda": null
+    },
+    {
+      "ticker": "ICICIBANK.NS",
+      "sector": "Financial Services",
+      "currency": "INR",
+      "last_close": 1636.3000488281,
+      "ret_1d": -0.0139800851,
+      "ret_5d": -0.0225208788,
+      "ret_21d": 0.0218572403,
+      "realised_vol_30d": 0.3331702704,
+      "high_52w": 1685.0999755859,
+      "pct_from_52w_high": -0.0289596626,
+      "market_cap_bn": 11674.955027624,
+      "pe": 20.23166,
+      "ev_ebitda": null
+    },
+    {
+      "ticker": "INFY.NS",
+      "sector": "Technology",
+      "currency": "INR",
+      "last_close": 1098.9000244141,
+      "ret_1d": 0.0033784454,
+      "ret_5d": -0.0872923385,
+      "ret_21d": -0.0089285931,
+      "realised_vol_30d": 0.337114925,
+      "high_52w": 1616.9676513672,
+      "pct_from_52w_high": -0.3203945524,
+      "market_cap_bn": 4516.485939025,
+      "pe": 14.846871,
+      "ev_ebitda": 921.421
+    },
+    {
+      "ticker": "ITC.NS",
+      "sector": "Consumer Defensive",
+      "currency": "INR",
+      "last_close": 305.0,
+      "ret_1d": 0.0019711108,
+      "ret_5d": -0.0016366612,
+      "ret_21d": 0.0283209498,
+      "realised_vol_30d": 0.2141887443,
+      "high_52w": 388.4066772461,
+      "pct_from_52w_high": -0.2147405854,
+      "market_cap_bn": 3772.423783681,
+      "pe": 19.933775,
+      "ev_ebitda": 14.592
+    },
+    {
+      "ticker": "LT.NS",
+      "sector": "Industrials",
+      "currency": "INR",
+      "last_close": 4324.7998046875,
+      "ret_1d": 0.0081118426,
+      "ret_5d": 0.0387413966,
+      "ret_21d": 0.0398653053,
+      "realised_vol_30d": 0.1851054918,
+      "high_52w": 4375.3642578125,
+      "pct_from_52w_high": -0.0115566271,
+      "market_cap_bn": 5902.55601936,
+      "pe": 32.780624,
+      "ev_ebitda": 18.303
+    },
+    {
+      "ticker": "RELIANCE.NS",
+      "sector": "Energy",
+      "currency": "INR",
+      "last_close": 1246.0,
+      "ret_1d": 0.001607717,
+      "ret_5d": -0.0301237274,
+      "ret_21d": -0.0858400587,
+      "realised_vol_30d": 0.1853231783,
+      "high_52w": 1584.9718017578,
+      "pct_from_52w_high": -0.2138661403,
+      "market_cap_bn": 16719.451591031,
+      "pe": 20.36091,
+      "ev_ebitda": 11.246
+    },
+    {
+      "ticker": "TCS.NS",
+      "sector": "Technology",
+      "currency": "INR",
+      "last_close": 2540.0,
+      "ret_1d": 0.0180360721,
+      "ret_5d": -0.0402781281,
+      "ret_21d": 0.0674511452,
+      "realised_vol_30d": 0.3315699288,
+      "high_52w": 3187.3376464844,
+      "pct_from_52w_high": -0.2030966651,
+      "market_cap_bn": 9094.7865939966,
+      "pe": 17.308407,
+      "ev_ebitda": 11.961
+    }
+  ],
+  "headlines": [
+    {
+      "url_hash": "970919765c4bc058",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "MCX revives bullion index futures, offering exposure to gold and silver",
+      "published_at": "2026-12-21T18:24:35.000",
+      "url": "https://www.business-standard.com/markets/news/mcx-revives-bullion-index-futures-offering-exposure-to-gold-and-silver-126122101114_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "b82c8376e7ddfcce",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "CBI books suspended SEBI official, two others over 'multi-crore bribery'",
+      "published_at": "2026-12-21T17:28:00.000",
+      "url": "https://www.business-standard.com/markets/news/cbi-books-suspended-sebi-official-two-others-over-multi-crore-bribery-126122100608_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "325180c1f62802a4",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "From Fed rates to quantum fears: 5 forces hitting crypto",
+      "published_at": "2026-12-21T16:04:48.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/from-fed-rates-to-quantum-fears-5-forces-hitting-crypto/slideshow/136928090.cms",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "95bd52e09faac127",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "CLSA India begins single-stock futures trading on NSE IX in GIFT City",
+      "published_at": "2026-12-21T15:48:36.000",
+      "url": "https://www.business-standard.com/markets/news/clsa-india-begins-single-stock-futures-trading-on-nse-ix-in-gift-city-126122101302_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "2ac3c4f8da7ab6e3",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "IIFL Finance shares plunge 12.3% amid \u20b99,292 crore tax penalty concerns",
+      "published_at": "2026-12-21T14:15:02.000",
+      "url": "https://www.business-standard.com/markets/news/iifl-finance-shares-plunge-12-3-amid-9-292-crore-tax-penalty-concerns-126122101127_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "8fe036401f3d95b0",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Nabard raises \u20b97,524 crore at 8.49%; Sidbi to tap bond market on Tuesday",
+      "published_at": "2026-12-21T13:42:13.000",
+      "url": "https://www.business-standard.com/markets/news/nabard-raises-7-524-crore-at-8-49-sidbi-to-tap-bond-market-on-tuesday-126122101062_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "65df6ba7f1c34cd3",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Cyber fears, credit worries drag PSB shares lower; PSU Bank index falls",
+      "published_at": "2026-12-21T13:38:58.000",
+      "url": "https://www.business-standard.com/markets/news/nifty-psu-bank-index-tumbles-4-3-as-cyberattack-fears-add-to-sector-woes-126122101053_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "3e8b2a6059b5886f",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "US Stock Market Live: US stocks rise as megacap rally offsets chip weakness",
+      "published_at": "2026-12-21T12:33:58.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-alphabet-meta-micron-chip-ai-china-export-brent-crude-oil-inflation-fed-rate-hike-prices-december-21-2026/liveblog/136922851.cms",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "d80b4a46198f2452",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "6 IPOs to open for subscription this week to collectively raise Rs 4,089 crore. Check the list",
+      "published_at": "2026-12-21T12:17:48.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/6-ipos-to-open-for-subscription-this-week-to-collectively-raise-rs-4089-crore-check-the-list/slideshow/136922515.cms",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "b3bddf35966560ab",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Patanjali Foods among 7 stocks that hit 52-week low and slipped up to 24% in a month",
+      "published_at": "2026-12-21T11:40:56.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-7-stocks-that-hit-52-week-low-and-slipped-up-to-24-in-a-month/slideshow/136921105.cms",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "cf97203facd177ae",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Rupee falls 4 paise to close at 92.42 against US dollar",
+      "published_at": "2026-12-21T11:26:35.000",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar/articleshow/136920432.cms",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "90563073fb6d8461",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Sebi warns investors against unregulated fractional real estate platforms",
+      "published_at": "2026-12-21T11:03:30.000",
+      "url": "https://www.business-standard.com/markets/news/sebi-warns-investors-against-unregulated-fractional-real-estate-platforms-126122100727_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "51d92ca3369e4687",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Nifty PSU Bank index tanks 4%; BOI, PNB, UBI, Indian Bank slip up to 6%",
+      "published_at": "2026-12-21T09:49:49.000",
+      "url": "https://www.business-standard.com/markets/news/nifty-psu-bank-index-tanks-4-boi-pnb-ubi-indian-bank-slip-up-to-6-126122100557_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "1363e99394ce1723",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Sensex rejig: Trent gains 3%, Shriram Finance slips post changes",
+      "published_at": "2026-12-21T09:43:16.000",
+      "url": "https://www.business-standard.com/markets/news/sensex-rejig-trent-gains-3-shriram-finance-slips-post-changes-126122100564_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "7f42cd7e9ef7e747",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Volume shocker: Capri Global Capital plunges 10% post QIB issue",
+      "published_at": "2026-12-21T08:52:09.000",
+      "url": "https://www.business-standard.com/markets/news/volume-shocker-capri-global-capital-plunges-10-post-qib-issue-126122100446_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "0d61733089662ff2",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Bank of Maharashtra tanks 6% on \u20b992-cr cyber fraud; sees no material impact",
+      "published_at": "2026-12-21T08:23:58.000",
+      "url": "https://www.business-standard.com/markets/news/bank-of-maharashtra-share-tanks-6-on-92-cr-cyber-fraud-sees-no-material-impact-126122100386_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "c00ec485ab4b6d7b",
+      "ticker": "ICICIBANK.NS",
+      "source": "Business Standard Markets",
+      "title": "GQG Partners offloads $1 bn stake in Adani Enterprises amid stock decline",
+      "published_at": "2026-12-21T08:15:33.000",
+      "url": "https://www.business-standard.com/markets/news/gqg-partners-offloads-1-bn-stake-in-adani-enterprises-amid-stock-decline-126122100413_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "fe67253a4a4a95f6",
+      "ticker": "ICICIBANK.NS",
+      "source": "Business Standard Markets",
+      "title": "Hyundai Motor India down 4th straight day; ICICI Sec retains 'Buy' rating",
+      "published_at": "2026-12-21T08:06:36.000",
+      "url": "https://www.business-standard.com/markets/news/hyundai-motor-india-down-4th-straight-day-icici-sec-retains-buy-rating-126122100406_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "7691d00c5038b132",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Record money flows into Category III AIFs, but SIFs are closing in",
+      "published_at": "2026-12-21T07:43:50.000",
+      "url": "https://www.business-standard.com/markets/news/category-iii-aif-record-inflows-sifs-emerging-competition-126122100375_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "27cf73ca20327875",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Patanjali Foods shares fall 5% as company revisits \u20b9965 crore buyback terms",
+      "published_at": "2026-12-21T07:38:46.000",
+      "url": "https://www.business-standard.com/markets/news/patanjali-foods-shares-fall-5-as-company-revisits-965-crore-buyback-terms-126122100360_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "6c180cf18e687cda",
+      "ticker": "BHARTIARTL.NS",
+      "source": "Economic Times Markets",
+      "title": "Stocks to buy: Jefferies lists HDFC Bank, Groww among its 10 top stock picks for 2027",
+      "published_at": "2026-12-21T07:24:37.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-jefferies-lists-hdfc-bank-groww-among-its-10-top-stock-picks-for-2027/slideshow/136914992.cms",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "dafb3d92247ccc7a",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Nifty India Defence index rallies 14% in 1 month, hits new high; here's why",
+      "published_at": "2026-12-21T07:22:33.000",
+      "url": "https://www.business-standard.com/markets/news/nifty-india-defence-index-rallies-14-in-1-month-hits-new-high-here-s-why-126122100333_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "dbecaf8cc4e7c25f",
+      "ticker": "HDFCBANK.NS",
+      "source": "Economic Times Markets",
+      "title": "Stocks to buy in 2027: HDFC Bank, Nestle, and 4 others with up to 36% upside potential. Own any?",
+      "published_at": "2026-12-21T07:13:40.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-hdfc-bank-nestle-and-4-others-with-up-to-36-upside-potential-own-any/slideshow/136914445.cms",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "1a198516e85865b3",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "India bonds tread water; oil rally keeps traders wary",
+      "published_at": "2026-12-21T07:03:23.000",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "824f6485fb1eb537",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "General Mills Stock: Is the worst behind? Analysts see value despite four years of losses",
+      "published_at": "2026-12-21T06:28:59.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/general-mills-stock-is-the-worst-behind-analysts-see-value-despite-four-years-of-losses/slideshow/136914239.cms",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    }
+  ]
+}

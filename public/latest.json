@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T17:47:16.884510+00:00",
+  "generated_at": "2026-12-21T21:13:04.308256+00:00",
   "commentary_source": "fallback",
   "commentary": {
     "market_tone": "Breadth was risk-on: 5 of 8 names advanced on the day.",
@@ -13,7 +13,7 @@
     ],
     "watch_items": [
       "Highest 30-day realised volatility: INFY.NS at 33.7% annualised.",
-      "60 headlines collected, 3 tagged to a watchlist name by substring match (unverified).",
+      "60 headlines collected, 4 tagged to a watchlist name by substring match (unverified).",
       "Commentary model was unavailable, so no qualitative read is included."
     ],
     "source": "deterministic-fallback (model returned unusable output twice)",
@@ -31,9 +31,9 @@
       "realised_vol_30d": 0.2249786412,
       "high_52w": 2161.6999511719,
       "pct_from_52w_high": -0.0736919694,
-      "market_cap_bn": 12493.8713922071,
-      "pe": 39.896397,
-      "ev_ebitda": 12.001
+      "market_cap_bn": 12584.3432399658,
+      "pe": 40.1853,
+      "ev_ebitda": 12.076
     },
     {
       "ticker": "HDFCBANK.NS",
@@ -46,8 +46,8 @@
       "realised_vol_30d": 0.2482762495,
       "high_52w": 985.3035888672,
       "pct_from_52w_high": -0.1104771949,
-      "market_cap_bn": 13529.0551928179,
-      "pe": 19.157377,
+      "market_cap_bn": 13405.5654270758,
+      "pe": 19.003283,
       "ev_ebitda": null
     },
     {
@@ -61,8 +61,8 @@
       "realised_vol_30d": 0.3331702704,
       "high_52w": 1685.0999755859,
       "pct_from_52w_high": -0.0289596626,
-      "market_cap_bn": 11760.4221743227,
-      "pe": 20.09456,
+      "market_cap_bn": 11674.955027624,
+      "pe": 20.23166,
       "ev_ebitda": null
     },
     {
@@ -76,9 +76,9 @@
       "realised_vol_30d": 0.337114925,
       "high_52w": 1616.9676513672,
       "pct_from_52w_high": -0.3203945524,
-      "market_cap_bn": 4451.2704113546,
-      "pe": 14.632491,
-      "ev_ebitda": 908.108
+      "market_cap_bn": 4516.485939025,
+      "pe": 14.846871,
+      "ev_ebitda": 921.421
     },
     {
       "ticker": "ITC.NS",
@@ -91,9 +91,9 @@
       "realised_vol_30d": 0.2141887443,
       "high_52w": 388.4066772461,
       "pct_from_52w_high": -0.2147405854,
-      "market_cap_bn": 3822.472853705,
-      "pe": 20.414993,
-      "ev_ebitda": 14.797
+      "market_cap_bn": 3772.423783681,
+      "pe": 19.933775,
+      "ev_ebitda": 14.592
     },
     {
       "ticker": "LT.NS",
@@ -106,9 +106,9 @@
       "realised_vol_30d": 0.1851054918,
       "high_52w": 4375.3642578125,
       "pct_from_52w_high": -0.0115566271,
-      "market_cap_bn": 5950.4366246352,
-      "pe": 33.313816,
-      "ev_ebitda": 18.437
+      "market_cap_bn": 5902.55601936,
+      "pe": 32.780624,
+      "ev_ebitda": 18.303
     },
     {
       "ticker": "RELIANCE.NS",
@@ -121,9 +121,9 @@
       "realised_vol_30d": 0.1853231783,
       "high_52w": 1584.9718017578,
       "pct_from_52w_high": -0.2138661403,
-      "market_cap_bn": 16861.543247612,
-      "pe": 20.533949,
-      "ev_ebitda": 11.322
+      "market_cap_bn": 16719.451591031,
+      "pe": 20.36091,
+      "ev_ebitda": 11.246
     },
     {
       "ticker": "TCS.NS",
@@ -134,238 +134,238 @@
       "ret_5d": -0.0402781281,
       "ret_21d": 0.0674511452,
       "realised_vol_30d": 0.3315699288,
-      "high_52w": 3187.337890625,
-      "pct_from_52w_high": -0.2030967261,
-      "market_cap_bn": 9189.94229572,
-      "pe": 17.80457,
-      "ev_ebitda": 12.092
+      "high_52w": 3187.3376464844,
+      "pct_from_52w_high": -0.2030966651,
+      "market_cap_bn": 9094.7865939966,
+      "pe": 17.308407,
+      "ev_ebitda": 11.961
     }
   ],
   "headlines": [
     {
-      "url_hash": "2536455f2eb3e8cc",
+      "url_hash": "970919765c4bc058",
       "ticker": null,
       "source": "Business Standard Markets",
-      "title": "Sebi mandates regulatory nods for financial ads with celebrities",
-      "published_at": "2026-12-18T17:04:19.000",
-      "url": "https://www.business-standard.com/markets/news/sebi-mandates-regulatory-nods-for-financial-ads-with-celebrities-126121801432_1.html",
-      "fetched_at": "2026-12-18T17:47:13.466"
+      "title": "MCX revives bullion index futures, offering exposure to gold and silver",
+      "published_at": "2026-12-21T18:24:35.000",
+      "url": "https://www.business-standard.com/markets/news/mcx-revives-bullion-index-futures-offering-exposure-to-gold-and-silver-126122101114_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
     },
     {
-      "url_hash": "b00e13c6da610cfd",
+      "url_hash": "b82c8376e7ddfcce",
       "ticker": null,
       "source": "Business Standard Markets",
-      "title": "Svatantra Microfin IPO subscribed 2.31 times as QIBs lead investor demand",
-      "published_at": "2026-12-18T15:47:18.000",
-      "url": "https://www.business-standard.com/markets/ipo/svatantra-microfin-ipo-subscribed-2-31-times-as-qibs-lead-investor-demand-126121801321_1.html",
-      "fetched_at": "2026-12-18T17:47:13.466"
+      "title": "CBI books suspended SEBI official, two others over 'multi-crore bribery'",
+      "published_at": "2026-12-21T17:28:00.000",
+      "url": "https://www.business-standard.com/markets/news/cbi-books-suspended-sebi-official-two-others-over-multi-crore-bribery-126122100608_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
     },
     {
-      "url_hash": "aed5c7d5d6f2797b",
+      "url_hash": "325180c1f62802a4",
       "ticker": null,
       "source": "Economic Times Markets",
-      "title": "Aditya Birla Real Estate partners with Shipra Group to build Rs 5,300 cr housing project in Noida",
-      "published_at": "2026-12-18T15:02:20.000",
-      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/aditya-birla-real-estate-partners-with-shipra-group-to-build-rs-5300-cr-housing-project-in-noida/articleshow/136856268.cms",
-      "fetched_at": "2026-12-18T17:47:13.466"
+      "title": "From Fed rates to quantum fears: 5 forces hitting crypto",
+      "published_at": "2026-12-21T16:04:48.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/from-fed-rates-to-quantum-fears-5-forces-hitting-crypto/slideshow/136928090.cms",
+      "fetched_at": "2026-12-21T21:12:56.424"
     },
     {
-      "url_hash": "6a75efe1b422997a",
+      "url_hash": "95bd52e09faac127",
       "ticker": null,
       "source": "Business Standard Markets",
-      "title": "BSE shares surge over 9% as brokerages raise targets after fee hike",
-      "published_at": "2026-12-18T14:55:50.000",
-      "url": "https://www.business-standard.com/markets/news/bse-shares-surge-over-9-as-brokerages-raise-targets-after-fee-hike-126121800733_1.html",
-      "fetched_at": "2026-12-18T17:47:13.466"
+      "title": "CLSA India begins single-stock futures trading on NSE IX in GIFT City",
+      "published_at": "2026-12-21T15:48:36.000",
+      "url": "https://www.business-standard.com/markets/news/clsa-india-begins-single-stock-futures-trading-on-nse-ix-in-gift-city-126122101302_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
     },
     {
-      "url_hash": "76f20a453dfeabbd",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "Celebrity endorsements in financial ads to require prior approval under Sebi's common code",
-      "published_at": "2026-12-18T14:26:55.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/celebrity-endorsements-in-financial-ads-to-require-prior-approval-under-sebis-common-code/articleshow/136855407.cms",
-      "fetched_at": "2026-12-18T17:47:13.466"
-    },
-    {
-      "url_hash": "1916614571799bbd",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "Jain Group plans Rs 900cr investment in real estate, hospitality in Bengal over four years",
-      "published_at": "2026-12-18T14:24:10.000",
-      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/jain-group-plans-rs-900cr-investment-in-real-estate-hospitality-in-bengal-over-four-years/articleshow/136855316.cms",
-      "fetched_at": "2026-12-18T17:47:13.466"
-    },
-    {
-      "url_hash": "7f92a83ec7dbba1b",
+      "url_hash": "2ac3c4f8da7ab6e3",
       "ticker": null,
       "source": "Business Standard Markets",
-      "title": "Sebi board to take up FPI relief, SME IPO reforms, fund-use norms on Dec 22",
-      "published_at": "2026-12-18T13:56:38.000",
-      "url": "https://www.business-standard.com/markets/news/sebi-board-to-take-up-fpi-relief-sme-ipo-reforms-fund-use-norms-on-dec-22-126121801126_1.html",
-      "fetched_at": "2026-12-18T17:47:13.466"
+      "title": "IIFL Finance shares plunge 12.3% amid \u20b99,292 crore tax penalty concerns",
+      "published_at": "2026-12-21T14:15:02.000",
+      "url": "https://www.business-standard.com/markets/news/iifl-finance-shares-plunge-12-3-amid-9-292-crore-tax-penalty-concerns-126122101127_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
     },
     {
-      "url_hash": "d0721105b9ed1a07",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "Dow Jones Live Updates: US stocks edge higher after Wall Street's blockbuster rally; S&P 500 eyes weekly gains",
-      "published_at": "2026-12-18T13:09:10.000",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-micron-amd-chip-ai-triple-witching-options-expiry-china-export-brent-crude-oil-prices-december-18-2026/liveblog/136853552.cms",
-      "fetched_at": "2026-12-18T17:47:13.466"
-    },
-    {
-      "url_hash": "afd371a27d43e54a",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "India bonds end week flat as oil spike spooks bulls",
-      "published_at": "2026-12-18T12:51:28.000",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms",
-      "fetched_at": "2026-12-18T17:47:13.466"
-    },
-    {
-      "url_hash": "087534d20d61d247",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month",
-      "published_at": "2026-12-18T12:27:50.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sun-pharma-among-5-stocks-that-hit-52-week-highs-and-rallied-up-to-16-in-a-month/slideshow/136852405.cms",
-      "fetched_at": "2026-12-18T17:47:13.466"
-    },
-    {
-      "url_hash": "07df0ea123683cb8",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "Rupee slips to one-week low on dollar rally, debt outflows",
-      "published_at": "2026-12-18T11:09:55.000",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-to-one-week-low-on-dollar-rally-debt-outflows/articleshow/136849926.cms",
-      "fetched_at": "2026-12-18T17:47:13.466"
-    },
-    {
-      "url_hash": "4f50f4b9cd794da0",
+      "url_hash": "8fe036401f3d95b0",
       "ticker": null,
       "source": "Business Standard Markets",
-      "title": "Premier, Waaree Energies, Emmvee Photovoltaic tank up to 12%; here's why",
-      "published_at": "2026-12-18T09:31:16.000",
-      "url": "https://www.business-standard.com/markets/news/premier-waaree-energies-emmvee-photovoltaic-tank-up-to-12-here-s-why-126121800554_1.html",
-      "fetched_at": "2026-12-18T17:47:13.466"
+      "title": "Nabard raises \u20b97,524 crore at 8.49%; Sidbi to tap bond market on Tuesday",
+      "published_at": "2026-12-21T13:42:13.000",
+      "url": "https://www.business-standard.com/markets/news/nabard-raises-7-524-crore-at-8-49-sidbi-to-tap-bond-market-on-tuesday-126122101062_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
     },
     {
-      "url_hash": "44c738fd6832738b",
+      "url_hash": "65df6ba7f1c34cd3",
       "ticker": null,
       "source": "Business Standard Markets",
-      "title": "Unimech Aerospace hits 52-week high, gains 4%; MOFSL reiterates BUY rating",
-      "published_at": "2026-12-18T09:18:34.000",
-      "url": "https://www.business-standard.com/markets/news/unimech-aerospace-hits-52-week-high-gains-4-mofsl-reiterates-buy-rating-126121800553_1.html",
-      "fetched_at": "2026-12-18T17:47:13.466"
+      "title": "Cyber fears, credit worries drag PSB shares lower; PSU Bank index falls",
+      "published_at": "2026-12-21T13:38:58.000",
+      "url": "https://www.business-standard.com/markets/news/nifty-psu-bank-index-tumbles-4-3-as-cyberattack-fears-add-to-sector-woes-126122101053_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
     },
     {
-      "url_hash": "ee2b52590aa1addd",
+      "url_hash": "3e8b2a6059b5886f",
       "ticker": null,
       "source": "Economic Times Markets",
-      "title": "BSE overhauls transaction and MPS charges from January 2027. All you need to know",
-      "published_at": "2026-12-18T08:50:14.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/bse-overhauls-transaction-and-mps-charges-from-january-2027-all-you-need-to-know/slideshow/136846101.cms",
-      "fetched_at": "2026-12-18T17:47:13.466"
+      "title": "US Stock Market Live: US stocks rise as megacap rally offsets chip weakness",
+      "published_at": "2026-12-21T12:33:58.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-alphabet-meta-micron-chip-ai-china-export-brent-crude-oil-inflation-fed-rate-hike-prices-december-21-2026/liveblog/136922851.cms",
+      "fetched_at": "2026-12-21T21:12:56.424"
     },
     {
-      "url_hash": "692e460b49d169d0",
-      "ticker": null,
-      "source": "Business Standard Markets",
-      "title": "Global oil reserves expected to refill 80% by end of 2027",
-      "published_at": "2026-12-18T08:47:04.000",
-      "url": "https://www.business-standard.com/markets/news/global-oil-reserves-expected-to-refill-80-by-end-of-2027-126121800511_1.html",
-      "fetched_at": "2026-12-18T17:47:13.466"
-    },
-    {
-      "url_hash": "773bfdefb7a4b841",
-      "ticker": null,
-      "source": "Business Standard Markets",
-      "title": "Black Box shares surge 11% on \u20b91,400 cr order from US-based hyperscaler",
-      "published_at": "2026-12-18T08:35:38.000",
-      "url": "https://www.business-standard.com/markets/news/black-box-shares-surge-11-on-1-400-cr-order-from-us-based-hyperscaler-126121800493_1.html",
-      "fetched_at": "2026-12-18T17:47:13.466"
-    },
-    {
-      "url_hash": "a748e67178d8b34c",
-      "ticker": null,
-      "source": "Business Standard Markets",
-      "title": "Gold loan margin call: Use savings or borrow elsewhere?",
-      "published_at": "2026-12-18T07:45:07.000",
-      "url": "https://www.business-standard.com/markets/news/gold-loan-margin-call-use-savings-or-borrow-elsewhere-126121800425_1.html",
-      "fetched_at": "2026-12-18T17:47:13.466"
-    },
-    {
-      "url_hash": "71045815e5dfd723",
-      "ticker": null,
-      "source": "Business Standard Markets",
-      "title": "Gold, silver prices fall again amid fears of further Fed rate hikes",
-      "published_at": "2026-12-18T07:37:53.000",
-      "url": "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html",
-      "fetched_at": "2026-12-18T17:47:13.466"
-    },
-    {
-      "url_hash": "401992ef5b314446",
-      "ticker": null,
-      "source": "Business Standard Markets",
-      "title": "Sun Pharma surges 5%, hits new high; market cap crosses \u20b95 trn, beats HUL",
-      "published_at": "2026-12-18T07:30:10.000",
-      "url": "https://www.business-standard.com/markets/news/sun-pharma-surges-5-hits-new-high-market-cap-crosses-5-trn-beats-hul-126121800389_1.html",
-      "fetched_at": "2026-12-18T17:47:13.466"
-    },
-    {
-      "url_hash": "9026a90138113598",
+      "url_hash": "d80b4a46198f2452",
       "ticker": null,
       "source": "Economic Times Markets",
-      "title": "Rs 1 crore to over Rs 13 crore: India's 10 biggest wealth creators",
-      "published_at": "2026-12-18T06:57:02.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/rs-1-crore-to-over-rs-13-crore-indias-10-biggest-wealth-creators/videoshow/136842704.cms",
-      "fetched_at": "2026-12-18T17:47:13.466"
+      "title": "6 IPOs to open for subscription this week to collectively raise Rs 4,089 crore. Check the list",
+      "published_at": "2026-12-21T12:17:48.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/6-ipos-to-open-for-subscription-this-week-to-collectively-raise-rs-4089-crore-check-the-list/slideshow/136922515.cms",
+      "fetched_at": "2026-12-21T21:12:56.424"
     },
     {
-      "url_hash": "d897d7976fbd02e4",
+      "url_hash": "b3bddf35966560ab",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Patanjali Foods among 7 stocks that hit 52-week low and slipped up to 24% in a month",
+      "published_at": "2026-12-21T11:40:56.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-7-stocks-that-hit-52-week-low-and-slipped-up-to-24-in-a-month/slideshow/136921105.cms",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "cf97203facd177ae",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Rupee falls 4 paise to close at 92.42 against US dollar",
+      "published_at": "2026-12-21T11:26:35.000",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar/articleshow/136920432.cms",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "90563073fb6d8461",
       "ticker": null,
       "source": "Business Standard Markets",
-      "title": "Bulls in charge! Sun Pharma, Honasa, Urban Company, Ather hit record highs",
-      "published_at": "2026-12-18T06:19:04.000",
-      "url": "https://www.business-standard.com/markets/news/bulls-in-charge-sun-pharma-honasa-urban-company-ather-energy-hit-record-highs-126121800295_1.html",
-      "fetched_at": "2026-12-18T17:47:13.466"
+      "title": "Sebi warns investors against unregulated fractional real estate platforms",
+      "published_at": "2026-12-21T11:03:30.000",
+      "url": "https://www.business-standard.com/markets/news/sebi-warns-investors-against-unregulated-fractional-real-estate-platforms-126122100727_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
     },
     {
-      "url_hash": "4eb2a156b6b21bc6",
+      "url_hash": "51d92ca3369e4687",
       "ticker": null,
       "source": "Business Standard Markets",
-      "title": "Fee squeeze leaves bankers with little to cheer amid India's IPO boom",
-      "published_at": "2026-12-18T06:14:17.000",
-      "url": "https://www.business-standard.com/finance/news/fee-squeeze-leaves-bankers-with-little-to-cheer-amid-india-s-ipo-boom-126121800308_1.html",
-      "fetched_at": "2026-12-18T17:47:13.466"
+      "title": "Nifty PSU Bank index tanks 4%; BOI, PNB, UBI, Indian Bank slip up to 6%",
+      "published_at": "2026-12-21T09:49:49.000",
+      "url": "https://www.business-standard.com/markets/news/nifty-psu-bank-index-tanks-4-boi-pnb-ubi-indian-bank-slip-up-to-6-126122100557_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
     },
     {
-      "url_hash": "4e07475ef48a38fc",
+      "url_hash": "1363e99394ce1723",
       "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "India bonds sink further on oil spike, supply glut",
-      "published_at": "2026-12-18T06:12:28.000",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms",
-      "fetched_at": "2026-12-18T17:47:13.466"
+      "source": "Business Standard Markets",
+      "title": "Sensex rejig: Trent gains 3%, Shriram Finance slips post changes",
+      "published_at": "2026-12-21T09:43:16.000",
+      "url": "https://www.business-standard.com/markets/news/sensex-rejig-trent-gains-3-shriram-finance-slips-post-changes-126122100564_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
     },
     {
-      "url_hash": "cab9b83705585cb3",
+      "url_hash": "7f42cd7e9ef7e747",
       "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "Multibagger IPOs: 11 stocks deliver up to 200% gains in 2026; do you own any?",
-      "published_at": "2026-12-18T05:58:16.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/multibagger-ipos-11-stocks-deliver-up-to-200-gains-in-2026-do-you-own-any/slideshow/136841388.cms",
-      "fetched_at": "2026-12-18T17:47:13.466"
+      "source": "Business Standard Markets",
+      "title": "Volume shocker: Capri Global Capital plunges 10% post QIB issue",
+      "published_at": "2026-12-21T08:52:09.000",
+      "url": "https://www.business-standard.com/markets/news/volume-shocker-capri-global-capital-plunges-10-post-qib-issue-126122100446_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
     },
     {
-      "url_hash": "6d6958ef385747c5",
+      "url_hash": "0d61733089662ff2",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Bank of Maharashtra tanks 6% on \u20b992-cr cyber fraud; sees no material impact",
+      "published_at": "2026-12-21T08:23:58.000",
+      "url": "https://www.business-standard.com/markets/news/bank-of-maharashtra-share-tanks-6-on-92-cr-cyber-fraud-sees-no-material-impact-126122100386_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "c00ec485ab4b6d7b",
+      "ticker": "ICICIBANK.NS",
+      "source": "Business Standard Markets",
+      "title": "GQG Partners offloads $1 bn stake in Adani Enterprises amid stock decline",
+      "published_at": "2026-12-21T08:15:33.000",
+      "url": "https://www.business-standard.com/markets/news/gqg-partners-offloads-1-bn-stake-in-adani-enterprises-amid-stock-decline-126122100413_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "fe67253a4a4a95f6",
+      "ticker": "ICICIBANK.NS",
+      "source": "Business Standard Markets",
+      "title": "Hyundai Motor India down 4th straight day; ICICI Sec retains 'Buy' rating",
+      "published_at": "2026-12-21T08:06:36.000",
+      "url": "https://www.business-standard.com/markets/news/hyundai-motor-india-down-4th-straight-day-icici-sec-retains-buy-rating-126122100406_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "7691d00c5038b132",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Record money flows into Category III AIFs, but SIFs are closing in",
+      "published_at": "2026-12-21T07:43:50.000",
+      "url": "https://www.business-standard.com/markets/news/category-iii-aif-record-inflows-sifs-emerging-competition-126122100375_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "27cf73ca20327875",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Patanjali Foods shares fall 5% as company revisits \u20b9965 crore buyback terms",
+      "published_at": "2026-12-21T07:38:46.000",
+      "url": "https://www.business-standard.com/markets/news/patanjali-foods-shares-fall-5-as-company-revisits-965-crore-buyback-terms-126122100360_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "6c180cf18e687cda",
+      "ticker": "BHARTIARTL.NS",
+      "source": "Economic Times Markets",
+      "title": "Stocks to buy: Jefferies lists HDFC Bank, Groww among its 10 top stock picks for 2027",
+      "published_at": "2026-12-21T07:24:37.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-jefferies-lists-hdfc-bank-groww-among-its-10-top-stock-picks-for-2027/slideshow/136914992.cms",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "dafb3d92247ccc7a",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Nifty India Defence index rallies 14% in 1 month, hits new high; here's why",
+      "published_at": "2026-12-21T07:22:33.000",
+      "url": "https://www.business-standard.com/markets/news/nifty-india-defence-index-rallies-14-in-1-month-hits-new-high-here-s-why-126122100333_1.html",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "dbecaf8cc4e7c25f",
+      "ticker": "HDFCBANK.NS",
+      "source": "Economic Times Markets",
+      "title": "Stocks to buy in 2027: HDFC Bank, Nestle, and 4 others with up to 36% upside potential. Own any?",
+      "published_at": "2026-12-21T07:13:40.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-hdfc-bank-nestle-and-4-others-with-up-to-36-upside-potential-own-any/slideshow/136914445.cms",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "1a198516e85865b3",
       "ticker": null,
       "source": "Economic Times Markets",
-      "title": "Sumitomo Chemical India among 4 stocks showing RSI Trending Up",
-      "published_at": "2026-12-18T05:52:58.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sumitomo-chemical-india-among-4-stocks-showing-rsi-trending-up/slideshow/136841059.cms",
-      "fetched_at": "2026-12-18T17:47:13.466"
+      "title": "India bonds tread water; oil rally keeps traders wary",
+      "published_at": "2026-12-21T07:03:23.000",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms",
+      "fetched_at": "2026-12-21T21:12:56.424"
+    },
+    {
+      "url_hash": "824f6485fb1eb537",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "General Mills Stock: Is the worst behind? Analysts see value despite four years of losses",
+      "published_at": "2026-12-21T06:28:59.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/general-mills-stock-is-the-worst-behind-analysts-see-value-despite-four-years-of-losses/slideshow/136914239.cms",
+      "fetched_at": "2026-12-21T21:12:56.424"
     }
   ]
 }
