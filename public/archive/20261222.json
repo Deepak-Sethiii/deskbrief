@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-22T19:31:35.441548+00:00",
+  "commentary_source": "fallback",
+  "commentary": {
+    "market_tone": "Breadth was risk-off: 2 of 8 names advanced on the day.",
+    "bullets": [
+      "Best performer on the day: INFY.NS at +1.47%.",
+      "Weakest on the day: ITC.NS at -1.31%.",
+      "Median one-day move across the watchlist: -0.82%.",
+      "INFY.NS sits furthest below its 52-week high, at -31.0%.",
+      "2 name(s) within 5% of the 52-week high: ICICIBANK.NS, LT.NS."
+    ],
+    "watch_items": [
+      "Highest 30-day realised volatility: TCS.NS at 32.6% annualised.",
+      "60 headlines collected, 3 tagged to a watchlist name by substring match (unverified).",
+      "Commentary model was unavailable, so no qualitative read is included."
+    ],
+    "source": "deterministic-fallback (model returned unusable output twice)",
+    "source_kind": "fallback"
+  },
+  "comps": [
+    {
+      "ticker": "BHARTIARTL.NS",
+      "sector": "Communication Services",
+      "currency": "INR",
+      "last_close": 2016.9000244141,
+      "ret_1d": 0.0072413103,
+      "ret_5d": 0.0002975627,
+      "ret_21d": -0.059281705,
+      "realised_vol_30d": 0.2258749775,
+      "high_52w": 2161.6999511719,
+      "pct_from_52w_high": -0.0669842855,
+      "market_cap_bn": 12416.50208118,
+      "pe": 39.649334,
+      "ev_ebitda": 11.936
+    },
+    {
+      "ticker": "HDFCBANK.NS",
+      "sector": "Financial Services",
+      "currency": "INR",
+      "last_close": 868.450012207,
+      "ret_1d": -0.0091277311,
+      "ret_5d": -0.0074857003,
+      "ret_21d": 0.056765667,
+      "realised_vol_30d": 0.2398582947,
+      "high_52w": 985.3035888672,
+      "pct_from_52w_high": -0.1185965199,
+      "market_cap_bn": 13347.6796877108,
+      "pe": 18.900547,
+      "ev_ebitda": null
+    },
+    {
+      "ticker": "ICICIBANK.NS",
+      "sector": "Financial Services",
+      "currency": "INR",
+      "last_close": 1624.4000244141,
+      "ret_1d": -0.0072725197,
+      "ret_5d": -0.0321734981,
+      "ret_21d": 0.0096339112,
+      "realised_vol_30d": 0.3029615555,
+      "high_52w": 1685.0999755859,
+      "pct_from_52w_high": -0.0360215726,
+      "market_cap_bn": 11643.3311652,
+      "pe": 20.176859,
+      "ev_ebitda": null
+    },
+    {
+      "ticker": "INFY.NS",
+      "sector": "Technology",
+      "currency": "INR",
+      "last_close": 1115.0,
+      "ret_1d": 0.0146509921,
+      "ret_5d": -0.0623948488,
+      "ret_21d": 0.0211557607,
+      "realised_vol_30d": 0.3239397642,
+      "high_52w": 1616.9676513672,
+      "pct_from_52w_high": -0.3104376584,
+      "market_cap_bn": 4529.0429851335,
+      "pe": 14.888149,
+      "ev_ebitda": 923.985
+    },
+    {
+      "ticker": "ITC.NS",
+      "sector": "Consumer Defensive",
+      "currency": "INR",
+      "last_close": 301.0,
+      "ret_1d": -0.0131147541,
+      "ret_5d": 0.0013306517,
+      "ret_21d": 0.0,
+      "realised_vol_30d": 0.218335305,
+      "high_52w": 388.4066772461,
+      "pct_from_52w_high": -0.2250390695,
+      "market_cap_bn": 3783.7034561239,
+      "pe": 19.993376,
+      "ev_ebitda": 14.638
+    },
+    {
+      "ticker": "LT.NS",
+      "sector": "Industrials",
+      "currency": "INR",
+      "last_close": 4290.0,
+      "ret_1d": -0.0080465701,
+      "ret_5d": 0.0274218656,
+      "ret_21d": 0.0187603895,
+      "realised_vol_30d": 0.1739569192,
+      "high_52w": 4375.3642578125,
+      "pct_from_52w_high": -0.019510206,
+      "market_cap_bn": 5859.903516656,
+      "pe": 32.80696,
+      "ev_ebitda": 18.183
+    },
+    {
+      "ticker": "RELIANCE.NS",
+      "sector": "Energy",
+      "currency": "INR",
+      "last_close": 1235.5,
+      "ret_1d": -0.0084269663,
+      "ret_5d": -0.037547677,
+      "ret_21d": -0.1018464511,
+      "realised_vol_30d": 0.1860217049,
+      "high_52w": 1584.9718017578,
+      "pct_from_52w_high": -0.2204908639,
+      "market_cap_bn": 16712.68532167,
+      "pe": 20.352669,
+      "ev_ebitda": 11.243
+    },
+    {
+      "ticker": "TCS.NS",
+      "sector": "Technology",
+      "currency": "INR",
+      "last_close": 2513.6999511719,
+      "ret_1d": -0.0103543499,
+      "ret_5d": -0.0385542355,
+      "ret_21d": 0.0729927023,
+      "realised_vol_30d": 0.3260019776,
+      "high_52w": 3187.337890625,
+      "pct_from_52w_high": -0.2113481415,
+      "market_cap_bn": 9164.615683094,
+      "pe": 17.755503,
+      "ev_ebitda": 12.057
+    }
+  ],
+  "headlines": [
+    {
+      "url_hash": "71cb44496dfd46d1",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Sebi examining mutual fund managers' investments in Sagar Defence IPO",
+      "published_at": "2026-12-22T17:36:35.000",
+      "url": "https://www.business-standard.com/markets/news/sebi-examining-mutual-fund-managers-investments-in-sagar-defence-ipo-126122201254_1.html",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "2ad6235f6adef71b",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Market Trading Guide: Cyient, BEML among 4 stocks to buy on Wednesday for strong returns",
+      "published_at": "2026-12-22T15:21:44.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-cyient-beml-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/136956195.cms",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "96e54a8353214d71",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Oswal Cables to launch \u20b9435-crore IPO on Dec 28, price band at \u20b9100-106",
+      "published_at": "2026-12-22T15:03:41.000",
+      "url": "https://www.business-standard.com/markets/ipo/oswal-cables-to-launch-435-crore-ipo-on-december-28-sets-price-band-126122200177_1.html",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "2b97e267452e8ee4",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "US stocks fall as chip export bill revives AI trade concerns, Nasdaq drops 1.4%",
+      "published_at": "2026-12-22T14:36:47.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-lower-as-chip-export-control-bill-hits-ai-trade/articleshow/136955047.cms",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "5d1b25659c2c6761",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Sebi to probe SpiceJet auditors resignation, Chairman Tuhin Kanta Pandey says",
+      "published_at": "2026-12-22T14:35:20.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-probe-spicejet-auditors-resignation-chairman-tuhin-kanta-pandey-says/articleshow/136955039.cms",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "1084705a5063c054",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Sebi eases FPI disclosure norms, shifts onus to company promoters",
+      "published_at": "2026-12-22T14:32:29.000",
+      "url": "https://www.business-standard.com/markets/news/sebi-scraps-additional-fpi-disclosures-shifts-compliance-onus-to-promoters-126122201260_1.html",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "db697545af668c03",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "No income-tax order imposing any penalty, clarifies IIFL Finance",
+      "published_at": "2026-12-22T14:02:11.000",
+      "url": "https://www.business-standard.com/markets/news/iifl-finance-shares-shed-15-in-two-days-jpmorgan-downgrades-the-stock-126122201198_1.html",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "bf3092f87993710d",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "US Stock Market live: US stocks fall as chip export curbs trigger AI trade selloff",
+      "published_at": "2026-12-22T13:06:47.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-intel-broadcom-amd-micron-microsoft-apple-meta-us-stock-market-today-chip-stocks-export-controls-ai-trade-pce-inflation-data-federal-reserve-interest-rates-treasury-yields-wall-street-news-22nd-december-2026/liveblog/136952917.cms",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "95420363c0ede4f6",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Waaree Energies among 11 stocks that hit 52-week lows and slipped up to 22% in a month",
+      "published_at": "2026-12-22T12:37:44.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/waaree-energies-among-11-stocks-that-hit-52-week-lows-and-slipped-up-to-22-in-a-month/slideshow/136952209.cms",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "a581d3f6b8697f3e",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Sebi approves scrapping additional FPI disclosures, reforms for SME listing",
+      "published_at": "2026-12-22T12:36:31.000",
+      "url": "https://www.business-standard.com/markets/news/sebi-cuts-minimum-sme-ipo-application-size-to-1-lakh-from-2-lakh-126122201034_1.html",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "95ad57718e11842a",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "BSE, NSE trading holidays 2027: Markets to be shut on 10 weekdays; check full list",
+      "published_at": "2026-12-22T12:29:02.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/bse-nse-trading-holidays-2027-markets-to-be-shut-on-10-weekdays-check-full-list/slideshow/136951804.cms",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "16ade4d0b7296454",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Vedanta Aluminium announces Rs 3,400 crore share buyback; fixes December 29 as record date",
+      "published_at": "2026-12-22T11:11:10.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/vedanta-aluminium-announces-rs-3400-crore-share-buyback-fixes-december-29-as-record-date/articleshow/136949130.cms",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "e0e172395162f29c",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Rupee logs 5th straight session of loss, slips 39 paise to 92.79 as Brent spikes, firm dollar weighs",
+      "published_at": "2026-12-22T10:52:05.000",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-5th-straight-session-of-loss-slips-39-paise-to-92-79-as-brent-spikes-firm-dollar-weighs/articleshow/136948753.cms",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "37e4d3d07beb7b90",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Shalimar Paints hovers near 20% lower band despite denying ED raid claims",
+      "published_at": "2026-12-22T09:36:29.000",
+      "url": "https://www.business-standard.com/markets/news/shalimar-paints-hovers-near-20-lower-band-despite-denying-ed-raid-claims-126122200664_1.html",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "62472d4094a9905a",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Hubtown, Ratnaveer Precision, AGI Infra, Marsons freeze at 20% lower limit",
+      "published_at": "2026-12-22T09:20:20.000",
+      "url": "https://www.business-standard.com/markets/news/hubtown-ratnaveer-precision-agi-infra-marson-freeze-at-20-lower-circuit-126122200595_1.html",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "cd932e415df2d686",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Acko files papers for \u20b92,700-3,000 cr IPO; Amazon, Lightspeed to exit part",
+      "published_at": "2026-12-22T08:59:24.000",
+      "url": "https://www.business-standard.com/companies/news/acko-files-papers-for-2-700-3-000-cr-ipo-amazon-lightspeed-to-exit-part-126122200578_1.html",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "a165d21e60ed32a8",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Acko is bringing its IPO to D-Street: 5 key things to know",
+      "published_at": "2026-12-22T08:51:56.000",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/acko-is-bringing-its-ipo-to-d-street-5-key-things-to-know/slideshow/136945605.cms",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "d0876c9fc4dd4422",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Buying a house amid AI uncertainty? Stress-test your finances first",
+      "published_at": "2026-12-22T08:39:37.000",
+      "url": "https://www.business-standard.com/markets/news/buying-a-house-amid-ai-uncertainty-stress-test-your-finances-first-126122200533_1.html",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "9cb8f8a97df50c27",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Travelstack Tech shares dip 6% as first post-listing earnings disappoint",
+      "published_at": "2026-12-22T08:29:07.000",
+      "url": "https://www.business-standard.com/markets/news/travelstack-tech-shares-dip-6-as-first-post-listing-earnings-disappoint-126122200509_1.html",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "162708174681e96a",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Religare picks HAL among 10 names for its 2027 portfolio. Do you own any?",
+      "published_at": "2026-12-22T07:58:53.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/religare-picks-hal-among-10-names-for-its-2027-portfolio-do-you-own-any/slideshow/136945098.cms",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "e1f5d8a883df7530",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Jio Financial, TaMo PV, Suzlon, 40 other BSE 500 stocks hit 52-week lows",
+      "published_at": "2026-12-22T07:43:02.000",
+      "url": "https://www.business-standard.com/markets/news/jio-financial-tamo-pv-suzlon-40-other-bse-500-stocks-hit-52-week-lows-126122200427_1.html",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "2ba5af2464b03c39",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "SJVN shares jump over 18%; here's what triggered the surge in PSU stock",
+      "published_at": "2026-12-22T07:31:26.000",
+      "url": "https://www.business-standard.com/markets/news/sjvn-shares-jump-over-18-here-s-what-triggered-the-surge-in-psu-stock-126122200436_1.html",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "b25512897e009414",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Indian equities in a rare sweet spot for 2027: Baroda BNP Paribas MF",
+      "published_at": "2026-12-22T07:27:04.000",
+      "url": "https://www.business-standard.com/markets/news/indian-equities-in-a-rare-sweet-spot-for-2027-baroda-bnp-paribas-mf-126122200433_1.html",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "588f43e1b199636d",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Market crash! Sensex tanks 1125 pts intraday, Nifty below 25,300: 4 factors",
+      "published_at": "2026-12-22T07:20:47.000",
+      "url": "https://www.business-standard.com/markets/news/market-crash-sensex-tanks-1125-pts-intraday-nifty-below-25-300-4-factors-126122200425_1.html",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    },
+    {
+      "url_hash": "b3a2868f4962d9da",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "1 share of Bosch to become 20 after split & 3:1 bonus; record date soon",
+      "published_at": "2026-12-22T06:46:41.000",
+      "url": "https://www.business-standard.com/markets/news/1-share-of-bosch-to-become-20-after-split-3-1-bonus-record-date-tomorrow-126122200389_1.html",
+      "fetched_at": "2026-12-22T19:31:27.847"
+    }
+  ]
+}
