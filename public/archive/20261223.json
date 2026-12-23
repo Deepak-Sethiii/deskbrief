@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-23T19:12:42.290408+00:00",
+  "commentary_source": "fallback",
+  "commentary": {
+    "market_tone": "Breadth was risk-off: 3 of 8 names advanced on the day.",
+    "bullets": [
+      "Best performer on the day: TCS.NS at +0.77%.",
+      "Weakest on the day: BHARTIARTL.NS at -1.33%.",
+      "Median one-day move across the watchlist: -0.16%.",
+      "INFY.NS sits furthest below its 52-week high, at -30.9%.",
+      "2 name(s) within 5% of the 52-week high: ICICIBANK.NS, LT.NS."
+    ],
+    "watch_items": [
+      "Highest 30-day realised volatility: TCS.NS at 32.7% annualised.",
+      "60 headlines collected, 3 tagged to a watchlist name by substring match (unverified).",
+      "Commentary model was unavailable, so no qualitative read is included."
+    ],
+    "source": "deterministic-fallback (model returned unusable output twice)",
+    "source_kind": "fallback"
+  },
+  "comps": [
+    {
+      "ticker": "BHARTIARTL.NS",
+      "sector": "Communication Services",
+      "currency": "INR",
+      "last_close": 1990.0,
+      "ret_1d": -0.0133373118,
+      "ret_5d": -0.0154363506,
+      "ret_21d": -0.079428207,
+      "realised_vol_30d": 0.2160487299,
+      "high_52w": 2161.6999511719,
+      "pct_from_52w_high": -0.079428207,
+      "market_cap_bn": 12416.50208118,
+      "pe": 39.649334,
+      "ev_ebitda": 11.936
+    },
+    {
+      "ticker": "HDFCBANK.NS",
+      "sector": "Financial Services",
+      "currency": "INR",
+      "last_close": 864.700012207,
+      "ret_1d": -0.0043180378,
+      "ret_5d": -0.0108670783,
+      "ret_21d": 0.0221040333,
+      "realised_vol_30d": 0.2208888325,
+      "high_52w": 985.3035888672,
+      "pct_from_52w_high": -0.1224024534,
+      "market_cap_bn": 13352.31054686,
+      "pe": 18.907104,
+      "ev_ebitda": null
+    },
+    {
+      "ticker": "ICICIBANK.NS",
+      "sector": "Financial Services",
+      "currency": "INR",
+      "last_close": 1620.0,
+      "ret_1d": -0.0027087074,
+      "ret_5d": -0.0284857571,
+      "ret_21d": -0.012195122,
+      "realised_vol_30d": 0.2733667906,
+      "high_52w": 1685.0999755859,
+      "pct_from_52w_high": -0.0386327082,
+      "market_cap_bn": 11730.296786866,
+      "pe": 20.042982,
+      "ev_ebitda": null
+    },
+    {
+      "ticker": "INFY.NS",
+      "sector": "Technology",
+      "currency": "INR",
+      "last_close": 1118.0999755859,
+      "ret_1d": 0.0027802472,
+      "ret_5d": -0.0395155064,
+      "ret_21d": 0.0183059887,
+      "realised_vol_30d": 0.3217165279,
+      "high_52w": 1616.9676513672,
+      "pct_from_52w_high": -0.3085205046,
+      "market_cap_bn": 4480.02999871,
+      "pe": 14.727031,
+      "ev_ebitda": 913.979
+    },
+    {
+      "ticker": "ITC.NS",
+      "sector": "Consumer Defensive",
+      "currency": "INR",
+      "last_close": 301.8999938965,
+      "ret_1d": 0.0029900129,
+      "ret_5d": 0.0093613766,
+      "ret_21d": 0.0093613766,
+      "realised_vol_30d": 0.2149751933,
+      "high_52w": 388.4066772461,
+      "pct_from_52w_high": -0.2227219263,
+      "market_cap_bn": 3808.7693948859,
+      "pe": 20.125828,
+      "ev_ebitda": 14.741
+    },
+    {
+      "ticker": "LT.NS",
+      "sector": "Industrials",
+      "currency": "INR",
+      "last_close": 4259.0,
+      "ret_1d": -0.0072261072,
+      "ret_5d": -0.0004693734,
+      "ret_21d": 0.0118552425,
+      "realised_vol_30d": 0.1701768717,
+      "high_52w": 4375.3642578125,
+      "pct_from_52w_high": -0.0265953303,
+      "market_cap_bn": 5896.2269383136,
+      "pe": 33.01032,
+      "ev_ebitda": 18.285
+    },
+    {
+      "ticker": "RELIANCE.NS",
+      "sector": "Energy",
+      "currency": "INR",
+      "last_close": 1235.0,
+      "ret_1d": -0.0004046945,
+      "ret_5d": -0.0283241542,
+      "ret_21d": -0.1034482759,
+      "realised_vol_30d": 0.1848966752,
+      "high_52w": 1584.9718017578,
+      "pct_from_52w_high": -0.2208063269,
+      "market_cap_bn": 16712.68532167,
+      "pe": 20.352669,
+      "ev_ebitda": 11.243
+    },
+    {
+      "ticker": "TCS.NS",
+      "sector": "Technology",
+      "currency": "INR",
+      "last_close": 2533.0,
+      "ret_1d": 0.0076779445,
+      "ret_5d": -0.0368821293,
+      "ret_21d": 0.0659877334,
+      "realised_vol_30d": 0.3267035423,
+      "high_52w": 3187.337890625,
+      "pct_from_52w_high": -0.2052929162,
+      "market_cap_bn": 9045.218795,
+      "pe": 17.524183,
+      "ev_ebitda": 11.893
+    }
+  ],
+  "headlines": [
+    {
+      "url_hash": "8c283649c7271a46",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns",
+      "published_at": "2026-12-23T16:22:09.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "d3127ad21b7ba930",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know",
+      "published_at": "2026-12-23T15:22:34.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "f6aa4c8583b92bf4",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Svatantra Microfin makes muted market debut, lists at 1.8% premium on NSE",
+      "published_at": "2026-12-23T15:16:03.000",
+      "url": "https://www.business-standard.com/markets/ipo/svatantra-microfin-makes-muted-market-debut-lists-at-1-8-premium-on-nse-126122301299_1.html",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "6df9001896053409",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "US stocks seesaw as megacaps decline, defensive stocks gain; rate-hike bets remain intact",
+      "published_at": "2026-12-23T14:37:42.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-subdued-after-inflation-data-ai-worries-linger/articleshow/136987580.cms",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "3f822ac2b4ef485b",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "India bonds climb as oil slide sparks bargain buying",
+      "published_at": "2026-12-23T13:30:46.000",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-climb-as-oil-slide-sparks-bargain-buying/articleshow/136985770.cms",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "fdb92434fcecda76",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "US Market Live Updates: US stocks steady after inflation data reinforces Fed rate hike outlook",
+      "published_at": "2026-12-23T13:21:49.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-inflation-data-nvidia-news-23rd-december-2026/liveblog/136985721.cms",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "c2e5f3b86e495c8f",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Bosch among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month",
+      "published_at": "2026-12-23T12:29:14.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/136984236.cms",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "54b951c938b698c2",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
+      "published_at": "2026-12-23T12:28:09.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "d6eb428abd418255",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Short selling should be easier and fully transparent: Sebi chief Pandey",
+      "published_at": "2026-12-23T12:23:37.000",
+      "url": "https://www.business-standard.com/markets/news/short-selling-should-be-easier-and-fully-transparent-sebi-chief-pandey-126122300970_1.html",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "1e6ccd3c537be366",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Sebi's revised SME IPO norms to reshape listing choices, improve access",
+      "published_at": "2026-12-23T12:18:30.000",
+      "url": "https://www.business-standard.com/markets/news/sebi-s-revised-sme-ipo-norms-to-reshape-listing-choices-improve-access-126122300960_1.html",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "d0e648ff547fe2df",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Sebi bars 12 over alleged stock tips in algo guise, impounds \u20b947.59 crore",
+      "published_at": "2026-12-23T12:03:11.000",
+      "url": "https://www.business-standard.com/markets/news/sebi-bars-12-over-alleged-stock-tips-in-algo-guise-impounds-47-59-crore-126122300923_1.html",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "9bece3f4ff953676",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Rupee dips as year-end flows, oil worries pinch",
+      "published_at": "2026-12-23T10:30:58.000",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-as-year-end-flows-oil-worries-pinch/articleshow/136979373.cms",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "16b156d69f94e593",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Knowledge Marine shares rise over 2% after \u20b9443 crore Paradip Port contract",
+      "published_at": "2026-12-23T09:44:19.000",
+      "url": "https://www.business-standard.com/markets/news/knowledge-marine-shares-rise-over-2-after-443-crore-paradip-port-contract-126122300680_1.html",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "1865322b4f321a86",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Sanathan Textiles shares jump 4% to fresh high, up 47% YTD; here's why",
+      "published_at": "2026-12-23T09:33:58.000",
+      "url": "https://www.business-standard.com/markets/news/sanathan-textiles-shares-jump-4-to-fresh-high-up-47-ytd-here-s-why-126122300650_1.html",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "3e75db16cea9b9e3",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "IREDA, Waaree to Premier Energies: What led to 3-10% rise in solar stocks?",
+      "published_at": "2026-12-23T08:54:04.000",
+      "url": "https://www.business-standard.com/markets/news/ireda-waaree-to-premier-energies-what-led-to-3-10-rise-in-solar-stocks-126122300566_1.html",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "7298fa1ff2bf8571",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "JBM Auto, Olectra shares rally up to 19% in a weak market on high volumes",
+      "published_at": "2026-12-23T08:26:55.000",
+      "url": "https://www.business-standard.com/markets/news/jbm-auto-olectra-shares-rally-up-to-19-in-a-weak-market-on-high-volumes-126122300528_1.html",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "0e32c0d93e88cb17",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "FIIs withdraw over Rs 10,000 crore each from 6 sectors in CY26; power, oil and auto among them",
+      "published_at": "2026-12-23T08:01:50.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-withdraw-over-rs-10000-crore-each-from-6-sectors-in-cy26-power-oil-and-auto-among-them/slideshow/136975039.cms",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "5cf681d62557eca9",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Allied Blenders rises for 2nd day, up 4% on \u20b99 cr investment in subsidiary",
+      "published_at": "2026-12-23T07:33:06.000",
+      "url": "https://www.business-standard.com/markets/news/allied-blenders-share-price-rises-for-2nd-day-up-4-on-9-cr-investment-in-subsidiary-126122300466_1.html",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "99e54da78724008f",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Emkay sees 15% upside in Nifty by December 2027, sets target at 29,500",
+      "published_at": "2026-12-23T07:23:19.000",
+      "url": "https://www.business-standard.com/markets/news/emkay-sees-15-upside-in-nifty-by-december-2027-sets-target-at-29-500-126122300467_1.html",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "1367b33c30d042ce",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Gold faces a difficult year-end as hawkish Fed limits upside near $3,700",
+      "published_at": "2026-12-23T07:19:28.000",
+      "url": "https://www.business-standard.com/markets/news/gold-faces-a-difficult-year-end-as-hawkish-fed-limits-upside-near-3-700-126122300451_1.html",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "d27dc4fb7a6c9f99",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "SAT sets aside Sebi's \u20b9512 cr refund order against Franklin Templeton",
+      "published_at": "2026-12-23T07:19:01.000",
+      "url": "https://www.business-standard.com/companies/news/sat-franklin-templeton-sebi-refund-order-six-debt-schemes-penalty-126122300447_1.html",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "930863969308944a",
+      "ticker": "BHARTIARTL.NS",
+      "source": "Business Standard Markets",
+      "title": "Vi stock down for 4th month; Airtel at 100-day EMA; what changed on charts?",
+      "published_at": "2026-12-23T07:18:42.000",
+      "url": "https://www.business-standard.com/markets/news/voda-idea-down-4th-straight-month-bharti-airtel-tests-100-day-ema-what-changed-on-charts-126122300446_1.html",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "15894d65295b06ff",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Gold, silver ETFs draw big money despite correction. What's in store for 2027?",
+      "published_at": "2026-12-23T07:08:02.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/gold-silver-etfs-draw-big-money-despite-correction-whats-in-store-for-2027/videoshow/136973462.cms",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "2cf015b15702078d",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Honasa Consumer soars over 129% in a year: Why Elara still sees more upside",
+      "published_at": "2026-12-23T06:31:42.000",
+      "url": "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    },
+    {
+      "url_hash": "3784196b82adb5c0",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
+      "published_at": "2026-12-23T06:23:42.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/intel-amd-shares-tumble-up-to-8-whats-behind-the-sell-off/slideshow/136973794.cms",
+      "fetched_at": "2026-12-23T19:12:34.988"
+    }
+  ]
+}
