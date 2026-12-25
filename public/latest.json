@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T19:02:51.634270+00:00",
+  "generated_at": "2026-12-25T18:54:13.473658+00:00",
   "commentary_source": "fallback",
   "commentary": {
-    "market_tone": "Breadth was risk-on: 4 of 8 names advanced on the day.",
+    "market_tone": "Breadth was risk-off: 0 of 8 names advanced on the day.",
     "bullets": [
-      "Best performer on the day: ICICIBANK.NS at +0.75%.",
-      "Weakest on the day: TCS.NS at -1.30%.",
-      "Median one-day move across the watchlist: +0.02%.",
-      "INFY.NS sits furthest below its 52-week high, at -31.6%.",
+      "Best performer on the day: ICICIBANK.NS at -0.13%.",
+      "Weakest on the day: BHARTIARTL.NS at -2.51%.",
+      "Median one-day move across the watchlist: -1.27%.",
+      "INFY.NS sits furthest below its 52-week high, at -33.0%.",
       "2 name(s) within 5% of the 52-week high: ICICIBANK.NS, LT.NS."
     ],
     "watch_items": [
-      "Highest 30-day realised volatility: TCS.NS at 32.8% annualised.",
-      "60 headlines collected, 4 tagged to a watchlist name by substring match (unverified).",
+      "Highest 30-day realised volatility: TCS.NS at 32.9% annualised.",
+      "60 headlines collected, 3 tagged to a watchlist name by substring match (unverified).",
       "Commentary model was unavailable, so no qualitative read is included."
     ],
     "source": "deterministic-fallback (model returned unusable output twice)",
@@ -24,29 +24,29 @@
       "ticker": "BHARTIARTL.NS",
       "sector": "Communication Services",
       "currency": "INR",
-      "last_close": 1990.0,
-      "ret_1d": 0.0,
-      "ret_5d": -0.0152415123,
-      "ret_21d": -0.0650692976,
-      "realised_vol_30d": 0.2114246286,
+      "last_close": 1940.0,
+      "ret_1d": -0.0251256281,
+      "ret_5d": -0.0480863592,
+      "ret_21d": -0.0838252656,
+      "realised_vol_30d": 0.2146448562,
       "high_52w": 2161.6999511719,
-      "pct_from_52w_high": -0.079428207,
+      "pct_from_52w_high": -0.1025581515,
       "market_cap_bn": 12104.52966708,
-      "pe": 38.65312,
+      "pe": 38.196495,
       "ev_ebitda": 11.677
     },
     {
       "ticker": "HDFCBANK.NS",
       "sector": "Financial Services",
       "currency": "INR",
-      "last_close": 865.0,
-      "ret_1d": 0.000346927,
-      "ret_5d": -0.01592719,
-      "ret_21d": 0.0577158387,
-      "realised_vol_30d": 0.2191969141,
+      "last_close": 859.799987793,
+      "ret_1d": -0.0060115748,
+      "ret_5d": -0.0201709541,
+      "ret_21d": 0.0160718215,
+      "realised_vol_30d": 0.2192981957,
       "high_52w": 985.3035888672,
-      "pct_from_52w_high": -0.1220979911,
-      "market_cap_bn": 13272.0423216072,
+      "pct_from_52w_high": -0.1273755647,
+      "market_cap_bn": 13272.0421331771,
       "pe": 18.793442,
       "ev_ebitda": null
     },
@@ -54,13 +54,13 @@
       "ticker": "ICICIBANK.NS",
       "sector": "Financial Services",
       "currency": "INR",
-      "last_close": 1632.0999755859,
-      "ret_1d": 0.0074691207,
-      "ret_5d": -0.0007347537,
-      "ret_21d": 0.0293913438,
-      "realised_vol_30d": 0.2723441441,
+      "last_close": 1630.0,
+      "ret_1d": -0.0012866709,
+      "ret_5d": -0.0177764387,
+      "ret_21d": -0.006097561,
+      "realised_vol_30d": 0.2701001893,
       "high_52w": 1685.0999755859,
-      "pct_from_52w_high": -0.0314521398,
+      "pct_from_52w_high": -0.0326983422,
       "market_cap_bn": 11715.2035798,
       "pe": 20.017193,
       "ev_ebitda": null
@@ -69,13 +69,13 @@
       "ticker": "INFY.NS",
       "sector": "Technology",
       "currency": "INR",
-      "last_close": 1106.0,
-      "ret_1d": -0.0108219085,
-      "ret_5d": -0.0193297108,
-      "ret_21d": 0.0023563309,
-      "realised_vol_30d": 0.316439687,
+      "last_close": 1083.5,
+      "ret_1d": -0.0203435805,
+      "ret_5d": -0.0106829362,
+      "ret_21d": -0.0411504425,
+      "realised_vol_30d": 0.3211568643,
       "high_52w": 1616.9676513672,
-      "pct_from_52w_high": -0.3160036324,
+      "pct_from_52w_high": -0.3299185676,
       "market_cap_bn": 4388.8901479225,
       "pe": 14.42743,
       "ev_ebitda": 895.373
@@ -84,13 +84,13 @@
       "ticker": "ITC.NS",
       "sector": "Consumer Defensive",
       "currency": "INR",
-      "last_close": 303.8999938965,
-      "ret_1d": 0.0066247103,
-      "ret_5d": 0.0174087093,
-      "ret_21d": 0.0096345312,
-      "realised_vol_30d": 0.2086832084,
-      "high_52w": 388.4066772461,
-      "pct_from_52w_high": -0.2175726843,
+      "last_close": 296.5,
+      "ret_1d": -0.0243500956,
+      "ret_5d": -0.0259526743,
+      "ret_21d": -0.0412287793,
+      "realised_vol_30d": 0.215232046,
+      "high_52w": 387.6915588379,
+      "pct_from_52w_high": -0.2352167767,
       "market_cap_bn": 3716.0254214665,
       "pe": 19.635761,
       "ev_ebitda": 14.361
@@ -99,14 +99,14 @@
       "ticker": "LT.NS",
       "sector": "Industrials",
       "currency": "INR",
-      "last_close": 4285.3999023438,
-      "ret_1d": 0.0061986152,
-      "ret_5d": -0.0010722838,
-      "ret_21d": 0.0452450071,
-      "realised_vol_30d": 0.1648486055,
+      "last_close": 4220.0,
+      "ret_1d": -0.0152610967,
+      "ret_5d": -0.0163170163,
+      "ret_21d": 0.0153994225,
+      "realised_vol_30d": 0.1703895427,
       "high_52w": 4375.3642578125,
-      "pct_from_52w_high": -0.0205615693,
-      "market_cap_bn": 5806.24391648,
+      "pct_from_52w_high": -0.0355088739,
+      "market_cap_bn": 5806.36588714,
       "pe": 32.506546,
       "ev_ebitda": 18.033
     },
@@ -114,14 +114,14 @@
       "ticker": "RELIANCE.NS",
       "sector": "Energy",
       "currency": "INR",
-      "last_close": 1235.0,
-      "ret_1d": 0.0,
-      "ret_5d": -0.0040322581,
-      "ret_21d": -0.0858623242,
-      "realised_vol_30d": 0.1842797404,
+      "last_close": 1228.8000488281,
+      "ret_1d": -0.0050202034,
+      "ret_5d": -0.0122186103,
+      "ret_21d": -0.1056117425,
+      "realised_vol_30d": 0.1816444469,
       "high_52w": 1584.9718017578,
-      "pct_from_52w_high": -0.2208063269,
-      "market_cap_bn": 16628.7835815936,
+      "pct_from_52w_high": -0.2247180376,
+      "market_cap_bn": 16628.7842423621,
       "pe": 20.250496,
       "ev_ebitda": 11.198
     },
@@ -129,19 +129,145 @@
       "ticker": "TCS.NS",
       "sector": "Technology",
       "currency": "INR",
-      "last_close": 2500.0,
-      "ret_1d": -0.01302803,
-      "ret_5d": -0.024237967,
-      "ret_21d": 0.0162601626,
-      "realised_vol_30d": 0.3278810271,
-      "high_52w": 3181.681640625,
-      "pct_from_52w_high": -0.2142519955,
-      "market_cap_bn": 8954.4047982982,
+      "last_close": 2474.8999023438,
+      "ret_1d": -0.0100400391,
+      "ret_5d": -0.0080561514,
+      "ret_21d": -0.0168435012,
+      "realised_vol_30d": 0.329246524,
+      "high_52w": 3181.6818847656,
+      "pct_from_52w_high": -0.2221409959,
+      "market_cap_bn": 8954.4044449693,
       "pe": 17.34824,
       "ev_ebitda": 11.769
     }
   ],
   "headlines": [
+    {
+      "url_hash": "8df64f3e5b9a51df",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Straive files papers for \u20b93,000 cr IPO; Vertis Infra Trust seeks nod",
+      "published_at": "2026-12-25T16:53:12.000",
+      "url": "https://www.business-standard.com/markets/ipo/straive-files-papers-for-3-000-cr-ipo-vertis-infra-trust-seeks-nod-126122500821_1.html",
+      "fetched_at": "2026-12-25T18:54:05.391"
+    },
+    {
+      "url_hash": "4ba2f5fd4baa79ee",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Carlyle-backed Quest Global files draft papers for \u20b910.7K crore listing",
+      "published_at": "2026-12-25T16:48:48.000",
+      "url": "https://www.business-standard.com/markets/ipo/carlyle-backed-quest-global-files-draft-papers-for-10-7k-crore-listing-126122500815_1.html",
+      "fetched_at": "2026-12-25T18:54:05.391"
+    },
+    {
+      "url_hash": "9d5ff89788e77d5a",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Sebi's certification reset gives SIF distribution a boost, enrolments rise",
+      "published_at": "2026-12-25T16:42:58.000",
+      "url": "https://www.business-standard.com/markets/news/sebi-s-certification-reset-gives-sif-distribution-a-boost-enrolments-rise-126122500497_1.html",
+      "fetched_at": "2026-12-25T18:54:05.391"
+    },
+    {
+      "url_hash": "c46831311daecfd8",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
+      "published_at": "2026-12-25T08:43:18.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
+      "fetched_at": "2026-12-25T18:54:05.391"
+    },
+    {
+      "url_hash": "8e5c0973ff179741",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Budget 2027: 10 expectations for the Indian economy and capital markets",
+      "published_at": "2026-12-25T08:38:23.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/budget-2027-10-expectations-for-the-indian-economy-and-capital-markets/articleshow/137036117.cms",
+      "fetched_at": "2026-12-25T18:54:05.391"
+    },
+    {
+      "url_hash": "37014aef34fd562e",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Depositories roll out unified account statement with bank deposits",
+      "published_at": "2026-12-25T07:36:44.000",
+      "url": "https://www.business-standard.com/markets/news/cdsl-nsdl-unified-account-statement-bank-fixed-deposits-investments-126122500273_1.html",
+      "fetched_at": "2026-12-25T18:54:05.391"
+    },
+    {
+      "url_hash": "757d92779c11f272",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Up to 72% gains in 1 month! Cyberattack wave puts these 7 cybersecurity stocks on a tear. Own any?",
+      "published_at": "2026-12-25T05:52:47.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-72-gains-in-1-month-cyberattack-wave-puts-these-7-cybersecurity-stocks-on-a-tear-own-any/slideshow/137033825.cms",
+      "fetched_at": "2026-12-25T18:54:05.391"
+    },
+    {
+      "url_hash": "70d3ba2b72707f48",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Top 5 wealth destroyers of 2026 plunge up to 96% YoY: Check details",
+      "published_at": "2026-12-25T04:30:21.000",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-5-wealth-destroyers-of-2026-plunge-up-to-96-yoy-check-details/slideshow/137032677.cms",
+      "fetched_at": "2026-12-25T18:54:05.391"
+    },
+    {
+      "url_hash": "7b863865d24db828",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Japan's Nikkei falls as tech stocks mirror Wall Street losses",
+      "published_at": "2026-12-25T04:13:29.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-falls-as-tech-stocks-mirror-wall-street-losses/articleshow/137032212.cms",
+      "fetched_at": "2026-12-25T18:54:05.391"
+    },
+    {
+      "url_hash": "86ee9ee820f94455",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Rupee likely to hover near 92-94/$ as dollar stays firm: UBI",
+      "published_at": "2026-12-25T04:11:15.000",
+      "url": "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi/articleshow/137032227.cms",
+      "fetched_at": "2026-12-25T18:54:05.391"
+    },
+    {
+      "url_hash": "117f397b0f37040e",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "China's yuan weakens as US chip curbs threaten renewed trade tensions",
+      "published_at": "2026-12-25T04:08:27.000",
+      "url": "https://economictimes.indiatimes.com/markets/forex/chinas-yuan-weakens-as-us-chip-curbs-threaten-renewed-trade-tensions/articleshow/137032164.cms",
+      "fetched_at": "2026-12-25T18:54:05.391"
+    },
+    {
+      "url_hash": "f3605031b2b53259",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Big Short\u2019s Michael Burry places a bet on UK housing",
+      "published_at": "2026-12-25T03:11:31.000",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/big-shorts-michael-burry-places-a-bet-on-uk-housing/articleshow/137031581.cms",
+      "fetched_at": "2026-12-25T18:54:05.391"
+    },
+    {
+      "url_hash": "9ad93b9723f2cd03",
+      "ticker": null,
+      "source": "Business Standard Markets",
+      "title": "Stock market holiday: Are NSE, BSE closed on December 25 for Christmas?",
+      "published_at": "2026-12-25T01:47:19.000",
+      "url": "https://www.business-standard.com/markets/news/stock-market-holiday-are-nse-bse-closed-on-december-25-for-christmas-126122400596_1.html",
+      "fetched_at": "2026-12-25T18:54:05.391"
+    },
+    {
+      "url_hash": "bfe3f9cfc4128772",
+      "ticker": null,
+      "source": "Economic Times Markets",
+      "title": "Carlyle-backed Quest Global files for $1.2 billion IPO",
+      "published_at": "2026-12-24T18:44:27.000",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms",
+      "fetched_at": "2026-12-25T18:54:05.391"
+    },
     {
       "url_hash": "c14854b42d99b382",
       "ticker": null,
@@ -149,7 +275,7 @@
       "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
       "published_at": "2026-12-24T18:23:13.000",
       "url": "https://www.business-standard.com/markets/news/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm-126122401277_1.html",
-      "fetched_at": "2026-12-24T19:02:44.713"
+      "fetched_at": "2026-12-25T18:54:05.391"
     },
     {
       "url_hash": "67e4a061862d328f",
@@ -158,7 +284,7 @@
       "title": "Markets fall nearly 2% this week as global cues sour investor sentiment",
       "published_at": "2026-12-24T18:17:38.000",
       "url": "https://www.business-standard.com/markets/news/markets-fall-nearly-2-this-week-as-global-cues-sour-investor-sentiment-126122401462_1.html",
-      "fetched_at": "2026-12-24T19:02:44.713"
+      "fetched_at": "2026-12-25T18:54:05.391"
     },
     {
       "url_hash": "016ea6a6b4b15b6d",
@@ -167,7 +293,7 @@
       "title": "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
       "published_at": "2026-12-24T18:10:53.000",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
-      "fetched_at": "2026-12-24T19:02:44.713"
+      "fetched_at": "2026-12-25T18:54:05.391"
     },
     {
       "url_hash": "b989fa232b0ba168",
@@ -176,7 +302,7 @@
       "title": "Sebi proposes extending automated trading restrictions to all UPSI events",
       "published_at": "2026-12-24T15:08:14.000",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms",
-      "fetched_at": "2026-12-24T19:02:44.713"
+      "fetched_at": "2026-12-25T18:54:05.391"
     },
     {
       "url_hash": "721d361ffeb94dde",
@@ -185,7 +311,7 @@
       "title": "US stocks rise on trade optimism, megacap gains ahead of Christmas",
       "published_at": "2026-12-24T14:50:57.000",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-open-higher-as-us-china-trade-truce-brings-christmas-cheer/articleshow/137019335.cms",
-      "fetched_at": "2026-12-24T19:02:44.713"
+      "fetched_at": "2026-12-25T18:54:05.391"
     },
     {
       "url_hash": "c7d176abac07659c",
@@ -194,7 +320,7 @@
       "title": "Yes Bank shares jump nearly 7% as SMFG keeps door open to higher stake",
       "published_at": "2026-12-24T14:43:45.000",
       "url": "https://www.business-standard.com/markets/news/yes-bank-shares-jump-nearly-7-as-smfg-keeps-door-open-to-higher-stake-126122401174_1.html",
-      "fetched_at": "2026-12-24T19:02:44.713"
+      "fetched_at": "2026-12-25T18:54:05.391"
     },
     {
       "url_hash": "e4758b0f94ab73e7",
@@ -203,7 +329,7 @@
       "title": "US Stock Market Highlights: US stocks end higher on Christmas Eve as trade optimism lifts Wall Street",
       "published_at": "2026-12-24T13:40:23.000",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-market-futures-us-china-trade-truce-santa-claus-rally-nvidia-micron-intel-ai-stocks-treasury-yields-inflation-news-24th-december-2026/liveblog/137018010.cms",
-      "fetched_at": "2026-12-24T19:02:44.713"
+      "fetched_at": "2026-12-25T18:54:05.391"
     },
     {
       "url_hash": "13a7136b7a9d4c7a",
@@ -212,7 +338,7 @@
       "title": "Sebi proposes tighter curbs on insider trading across all UPSI events",
       "published_at": "2026-12-24T13:36:39.000",
       "url": "https://www.business-standard.com/markets/news/sebi-proposes-tighter-curbs-on-insider-trading-across-all-upsi-events-126122401049_1.html",
-      "fetched_at": "2026-12-24T19:02:44.713"
+      "fetched_at": "2026-12-25T18:54:05.391"
     },
     {
       "url_hash": "e906b838d42d5cea",
@@ -221,7 +347,7 @@
       "title": "Carlsberg India shares debut at 19.8% premium, close 18.5% higher",
       "published_at": "2026-12-24T13:00:19.000",
       "url": "https://www.business-standard.com/markets/news/carlsberg-india-shares-debut-at-19-8-premium-close-18-5-higher-126122400982_1.html",
-      "fetched_at": "2026-12-24T19:02:44.713"
+      "fetched_at": "2026-12-25T18:54:05.391"
     },
     {
       "url_hash": "706fb44814b0b11f",
@@ -230,7 +356,7 @@
       "title": "GQG's Big India U-Turn: From Rs 37,000 Crore Bet to Heavy Selling",
       "published_at": "2026-12-24T12:54:00.000",
       "url": "https://economictimes.indiatimes.com/markets/stocks/gqgs-big-india-u-turn-from-rs-37000-crore-bet-to-heavy-selling/videoshow/137016560.cms",
-      "fetched_at": "2026-12-24T19:02:44.713"
+      "fetched_at": "2026-12-25T18:54:05.391"
     },
     {
       "url_hash": "d5ba6a0b32b494aa",
@@ -239,133 +365,7 @@
       "title": "Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen",
       "published_at": "2026-12-24T12:43:01.000",
       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/oil-prices-corporate-flows-push-rupee-to-sharpest-weekly-fall-in-sixteen/articleshow/137016101.cms",
-      "fetched_at": "2026-12-24T19:02:44.713"
-    },
-    {
-      "url_hash": "9039cded1265bf79",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "India bonds post first weekly loss in three on oil spike",
-      "published_at": "2026-12-24T12:25:00.000",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
-      "fetched_at": "2026-12-24T19:02:44.713"
-    },
-    {
-      "url_hash": "d0182f00a08b79a2",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "India's sovereign green bond market tops $10 bln, steady 'greenium' underscores investor demand",
-      "published_at": "2026-12-24T12:22:10.000",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/indias-sovereign-green-bond-market-tops-10-bln-steady-greenium-underscores-investor-demand/articleshow/137015440.cms",
-      "fetched_at": "2026-12-24T19:02:44.713"
-    },
-    {
-      "url_hash": "1b39b7b9f6642a5e",
-      "ticker": null,
-      "source": "Business Standard Markets",
-      "title": "Govt invites applications for technical member post at SAT in Mumbai",
-      "published_at": "2026-12-24T12:10:37.000",
-      "url": "https://www.business-standard.com/markets/news/govt-invites-applications-for-technical-member-post-at-sat-in-mumbai-126122400861_1.html",
-      "fetched_at": "2026-12-24T19:02:44.713"
-    },
-    {
-      "url_hash": "00f7e62c9cac67fc",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "From Wall Street to India: How AI cyberattack fears sparked a rally in paper stocks",
-      "published_at": "2026-12-24T12:08:54.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-wall-street-to-india-how-ai-cyberattack-fears-sparked-a-rally-in-paper-stocks/slideshow/137015396.cms",
-      "fetched_at": "2026-12-24T19:02:44.713"
-    },
-    {
-      "url_hash": "ccc43d8f20c6f1fd",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks",
-      "published_at": "2026-12-24T11:22:19.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/it-q3-preview-where-motilal-oswal-sees-growth-margin-pressure-and-value-in-tech-stocks/slideshow/137013751.cms",
-      "fetched_at": "2026-12-24T19:02:44.713"
-    },
-    {
-      "url_hash": "3d0342c8da95a3e1",
-      "ticker": null,
-      "source": "Economic Times Markets",
-      "title": "Tube Investments of India among 4 stocks hitting 52-week lows; slipped up to 10% in a month",
-      "published_at": "2026-12-24T10:51:46.000",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tube-investments-of-india-among-4-stocks-hitting-52-week-lows-slipped-up-to-10-in-a-month/slideshow/137012742.cms",
-      "fetched_at": "2026-12-24T19:02:44.713"
-    },
-    {
-      "url_hash": "5adda0071de87f43",
-      "ticker": null,
-      "source": "Business Standard Markets",
-      "title": "How AI cyberattacks are driving a revival in paper and microfilm companies",
-      "published_at": "2026-12-24T10:28:31.000",
-      "url": "https://www.business-standard.com/world-news/ai-cyberattacks-driving-revival-paper-microfilm-companies-126122400677_1.html",
-      "fetched_at": "2026-12-24T19:02:44.713"
-    },
-    {
-      "url_hash": "3ae0587d9d662571",
-      "ticker": null,
-      "source": "Business Standard Markets",
-      "title": "Volume shocker: OYO share price zooms 18%, up 37% against issue price",
-      "published_at": "2026-12-24T09:57:14.000",
-      "url": "https://www.business-standard.com/markets/news/volume-shocker-oyo-share-price-zooms-18-up-37-against-issue-price-126122400617_1.html",
-      "fetched_at": "2026-12-24T19:02:44.713"
-    },
-    {
-      "url_hash": "3526f5cd9f5123f0",
-      "ticker": null,
-      "source": "Business Standard Markets",
-      "title": "IndusInd Bank stock gains 4% in weak market, hits four-month high",
-      "published_at": "2026-12-24T09:36:12.000",
-      "url": "https://www.business-standard.com/markets/news/indusind-bank-stock-gains-4-in-weak-market-hits-four-month-high-126122400558_1.html",
-      "fetched_at": "2026-12-24T19:02:44.713"
-    },
-    {
-      "url_hash": "aebda22e1cbaba2d",
-      "ticker": null,
-      "source": "Business Standard Markets",
-      "title": "Bondada Engineering shares jump 17% on \u20b95,600 crore BharatNet project win",
-      "published_at": "2026-12-24T09:20:37.000",
-      "url": "https://www.business-standard.com/markets/news/bondada-engineering-shares-jump-17-on-5-601-crore-bharatnet-project-win-126122400585_1.html",
-      "fetched_at": "2026-12-24T19:02:44.713"
-    },
-    {
-      "url_hash": "08159fe6b0f17fc6",
-      "ticker": null,
-      "source": "Business Standard Markets",
-      "title": "HPCL, IOC flag 'Golden Crossover', BPCL lags; here's what analysts say",
-      "published_at": "2026-12-24T08:51:58.000",
-      "url": "https://www.business-standard.com/markets/news/hpcl-ioc-flag-golden-crossover-bpcl-lags-here-s-what-analysts-say-126122400529_1.html",
-      "fetched_at": "2026-12-24T19:02:44.713"
-    },
-    {
-      "url_hash": "b887449207ce0c1d",
-      "ticker": null,
-      "source": "Business Standard Markets",
-      "title": "Bosch share price slips 11% on huge volume after 34% rally in one month",
-      "published_at": "2026-12-24T08:21:47.000",
-      "url": "https://www.business-standard.com/markets/news/bosch-share-price-slips-11-on-huge-volume-after-34-rally-in-past-1-month-126122400477_1.html",
-      "fetched_at": "2026-12-24T19:02:44.713"
-    },
-    {
-      "url_hash": "d498e081a4525814",
-      "ticker": null,
-      "source": "Business Standard Markets",
-      "title": "Aeroflex Industries shares surge 8% on \u20b9200.53 crore expansion plan",
-      "published_at": "2026-12-24T07:52:41.000",
-      "url": "https://www.business-standard.com/markets/news/aeroflex-industries-shares-surge-8-on-200-53-crore-expansion-plan-126122400457_1.html",
-      "fetched_at": "2026-12-24T19:02:44.713"
-    },
-    {
-      "url_hash": "0dd7e6384ab7462f",
-      "ticker": null,
-      "source": "Business Standard Markets",
-      "title": "Shalimar Paints, Hubtown, Ratnaveer, AGI Infra tank up to 42% in 3 days",
-      "published_at": "2026-12-24T07:23:33.000",
-      "url": "https://www.business-standard.com/markets/news/shalimar-paints-hubtown-ratnaveer-agi-infra-tank-up-to-42-in-3-days-126122400375_1.html",
-      "fetched_at": "2026-12-24T19:02:44.713"
+      "fetched_at": "2026-12-25T18:54:05.391"
     }
   ]
 }
